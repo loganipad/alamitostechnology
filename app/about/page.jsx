@@ -58,10 +58,10 @@ export default function About() {
           </div>
           <div className="prose">
             <p>
-              Logan builds websites and sets up office technology for small businesses in Los Angeles and
-              Orange County, and lives in downtown Long Beach. He has built and now maintains the website and
-              office setup for a Los Angeles construction management firm, and works with owners who prefer
-              things explained plainly and done once.
+              Logan lives in downtown Long Beach and works with small businesses across Los Angeles and
+              Orange County. He builds their websites and sets up the technology their offices run on. His
+              recent work includes the website and full office setup for a construction management firm in
+              Los Angeles. Most of his clients are owners who want things explained plainly and done once.
             </p>
             <p>
               Reach him at{' '}
