@@ -32,11 +32,13 @@ export default function Services() {
               <p className="lead">{s.lead}</p>
             </div>
             <div>
-              <ul className="checklist">
-                {s.items.map((it) => (
-                  <li key={it}>{it}</li>
-                ))}
-              </ul>
+              {s.items && (
+                <ul className="checklist">
+                  {s.items.map((it) => (
+                    <li key={it}>{it}</li>
+                  ))}
+                </ul>
+              )}
               {s.detail && (
                 <div className="detail">
                   {s.detail.map((d) => (
