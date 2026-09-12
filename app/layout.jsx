@@ -48,19 +48,6 @@ export default function RootLayout({ children }) {
         <Nav />
         <main id="main">{children}</main>
         <Footer />
-        {/* Phones only (see .callbar in globals.css): one big button, always
-            on screen, for readers who would rather not hunt for it. */}
-        <div className="callbar">
-          {site.phoneLive ? (
-            <a href={site.phoneHref} className="btn btn-primary btn-lg">
-              Call {site.phone}
-            </a>
-          ) : (
-            <a href={site.emailHref} className="btn btn-primary btn-lg">
-              Email us
-            </a>
-          )}
-        </div>
       </body>
     </html>
   );
