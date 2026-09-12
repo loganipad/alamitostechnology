@@ -332,8 +332,6 @@ p{max-width:64ch}
 @media (max-width:900px){.problems{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.problems{grid-template-columns:1fr}}
 
-}
-
 /* Email under the hero buttons, so the address itself is readable and copyable */
 .hero-email{margin-top:16px;font-size:18px}
 .hero-email a{font-weight:700}
