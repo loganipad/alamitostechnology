@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Mark from '../components/Mark';
-import { site, services } from '../lib/site';
+import { site, services, clients, faq } from '../lib/site';
 
 export default function Home() {
   return (
@@ -38,7 +38,7 @@ export default function Home() {
           </div>
           <div className="cards">
             {services.map((s) => (
-              <Link key={s.slug} href={`/services#${s.slug}`} className="card">
+              <Link key={s.slug} href={`/services#${s.slug}`} className="card rv">
                 <h3>{s.title}</h3>
                 <p>{s.lead}</p>
                 <span className="card-more">Details</span>
@@ -55,7 +55,7 @@ export default function Home() {
             <h2>Three steps, no handoffs.</h2>
           </div>
           <ol className="steps">
-            <li>
+            <li className="rv">
               <span className="step-num">1</span>
               <h3>Call</h3>
               <p>
@@ -63,7 +63,7 @@ export default function Home() {
                 we can help and roughly what it will take.
               </p>
             </li>
-            <li>
+            <li className="rv">
               <span className="step-num">2</span>
               <h3>Visit</h3>
               <p>
@@ -71,7 +71,7 @@ export default function Home() {
                 work starts.
               </p>
             </li>
-            <li>
+            <li className="rv">
               <span className="step-num">3</span>
               <h3>Done, and kept that way</h3>
               <p>
@@ -90,18 +90,18 @@ export default function Home() {
             <h2>One accountable person, start to finish.</h2>
           </div>
           <ul className="reasons">
-            <li>
+            <li className="rv">
               <h3>No call centers</h3>
               <p>You talk to the person doing the work, every time. No tickets, no queue, no handoffs.</p>
             </li>
-            <li>
+            <li className="rv">
               <h3>On site, in plain language</h3>
               <p>
                 We work at your office and explain things the way you would explain them to a friend. You
                 will always know what was done and why.
               </p>
             </li>
-            <li>
+            <li className="rv">
               <h3>Website and office tech from the same hands</h3>
               <p>
                 When the same person builds your website and sets up your email, computers, and accounts,
@@ -113,6 +113,23 @@ export default function Home() {
       </section>
 
       <section className="section quiet">
+        <div className="wrap">
+          <div className="section-head">
+            <p className="eyebrow">Who we help</p>
+            <h2>Small offices that want one person to call.</h2>
+          </div>
+          <ul className="clients">
+            {clients.map((c) => (
+              <li key={c.title} className="rv">
+                <h3>{c.title}</h3>
+                <p>{c.text}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="section">
         <div className="wrap narrow">
           <p className="eyebrow">Recent work</p>
           <h2>A construction management firm in Los Angeles</h2>
@@ -121,6 +138,24 @@ export default function Home() {
             system, and phones chosen and coordinated so the whole office works together and the owner has one
             person to call.
           </p>
+        </div>
+      </section>
+
+      <section className="section quiet">
+        <div className="wrap split">
+          <div>
+            <p className="eyebrow">Common questions</p>
+            <h2>Before you call.</h2>
+            <p className="lead">Short answers to what most owners ask first.</p>
+          </div>
+          <div className="faq">
+            {faq.map((f) => (
+              <details key={f.q} className="faq-item">
+                <summary>{f.q}</summary>
+                <p>{f.a}</p>
+              </details>
+            ))}
+          </div>
         </div>
       </section>
 

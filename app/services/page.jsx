@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { site, services } from '../../lib/site';
 
 export const metadata = {
+  alternates: { canonical: '/services' },
   title: 'Services',
   description:
     'Websites, office IT, branding, and help choosing computers and phones for small businesses in Los Angeles and Orange County.',
@@ -29,11 +30,23 @@ export default function Services() {
               <h2>{s.title}</h2>
               <p className="lead">{s.lead}</p>
             </div>
-            <ul className="checklist">
-              {s.items.map((it) => (
-                <li key={it}>{it}</li>
-              ))}
-            </ul>
+            <div>
+              <ul className="checklist">
+                {s.items.map((it) => (
+                  <li key={it}>{it}</li>
+                ))}
+              </ul>
+              {s.examples && (
+                <div className="examples">
+                  <p className="eyebrow">For example</p>
+                  <ul>
+                    {s.examples.map((ex) => (
+                      <li key={ex}>{ex}</li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
           </div>
         </section>
       ))}

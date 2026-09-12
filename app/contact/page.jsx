@@ -1,7 +1,8 @@
 import ContactForm from '../../components/ContactForm';
-import { site } from '../../lib/site';
+import { site, areas } from '../../lib/site';
 
 export const metadata = {
+  alternates: { canonical: '/contact' },
   title: 'Contact',
   description: `Call ${site.phone} or send a message. Alamitos Technology serves Los Angeles County and Orange County from Long Beach.`,
 };
@@ -41,9 +42,7 @@ export default function Contact() {
 
             <p className="eyebrow">Service area</p>
             <p>
-              Based in {site.base}.
-              <br />
-              On-site work across {site.area}.
+              Based in {site.base}. On-site work across {site.area}, including {areas.slice(0, 8).join(', ')}, and nearby cities.
             </p>
 
             <p className="eyebrow">Hours</p>
@@ -65,6 +64,25 @@ export default function Contact() {
                 </p>
               </div>
             )}
+
+            <div className="next-steps">
+              <p className="eyebrow">What happens next</p>
+              <ol className="mini-steps">
+                <li>A short conversation about what you need and whether we are the right fit.</li>
+                <li>A visit to your office to look at what you have, if the job needs one.</li>
+                <li>A fixed price in writing before any work starts.</li>
+                <li>The work, done by the same person you first spoke with.</li>
+              </ol>
+
+              <p className="eyebrow">Helpful to have ready</p>
+              <ul className="mini-list">
+                <li>Your current website address, if you have one</li>
+                <li>Where your domain and email are registered, if you know</li>
+                <li>How many people and computers are in the office</li>
+                <li>What is not working, or what you want to build</li>
+              </ul>
+              <p className="small">None of this is required. A phone call with none of it is fine.</p>
+            </div>
           </div>
         </div>
       </section>

@@ -1,6 +1,8 @@
 import './globals.css';
 import Nav from '../components/Nav';
 import Footer from '../components/Footer';
+import Effects from '../components/Effects';
+import JsonLd from '../components/JsonLd';
 import { site, legalName } from '../lib/site';
 
 export const metadata = {
@@ -20,11 +22,15 @@ export const metadata = {
     ],
     apple: '/apple-touch-icon.png',
   },
+  alternates: { canonical: '/' },
   openGraph: {
     siteName: site.name,
     type: 'website',
     locale: 'en_US',
+    url: '/',
+    images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Alamitos Technology, Long Beach, California' }],
   },
+  twitter: { card: 'summary_large_image', images: ['/og.png'] },
 };
 
 export const viewport = {
@@ -39,9 +45,11 @@ export default function RootLayout({ children }) {
         <a className="skip" href="#main">
           Skip to content
         </a>
+        <JsonLd />
         <Nav />
         <main id="main">{children}</main>
         <Footer />
+        <Effects />
       </body>
     </html>
   );

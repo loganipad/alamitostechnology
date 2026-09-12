@@ -1,6 +1,6 @@
 import { site, legalName } from '../../lib/site';
 
-export const metadata = { title: 'Privacy' };
+export const metadata = { title: 'Privacy', alternates: { canonical: '/privacy' } };
 
 export default function Privacy() {
   return (

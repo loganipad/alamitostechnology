@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Mark from './Mark';
-import { site, legalName } from '../lib/site';
+import { site, areas } from '../lib/site';
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -10,7 +10,7 @@ export default function Footer() {
         <div className="footer-brand">
           <Mark className="footer-mark" reversed />
           <div className="wordmark on-dark">Alamitos Technology</div>
-          {site.llcActive && <div className="llc">LLC</div>}
+          <p className="footer-tag">One person, on site, in plain language.</p>
         </div>
 
         <div className="footer-col">
@@ -20,7 +20,7 @@ export default function Footer() {
           <p>
             {site.base}
             <br />
-            Serving {site.area}
+            Monday to Friday, 9 am to 6 pm
           </p>
         </div>
 
@@ -31,10 +31,15 @@ export default function Footer() {
           <Link href="/contact">Contact</Link>
           <Link href="/privacy">Privacy</Link>
         </div>
+
+        <div className="footer-col footer-areas">
+          <h2 className="eyebrow">Areas served</h2>
+          <p>{areas.join(', ')}, and the rest of {site.area}.</p>
+        </div>
       </div>
       <div className="wrap footer-legal">
         <p>
-          &copy; {year} {legalName}. {site.base}.
+          &copy; {year} {site.copyrightName}. {site.base}.
         </p>
       </div>
     </footer>

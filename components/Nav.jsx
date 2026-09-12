@@ -2,6 +2,7 @@
 
 import { useRef } from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import Mark from './Mark';
 import { site } from '../lib/site';
 
@@ -15,19 +16,21 @@ const links = [
 // JavaScript; the only enhancement is closing it once a route is chosen.
 export default function Nav() {
   const menuRef = useRef(null);
+  const pathname = usePathname();
   const closeMenu = () => menuRef.current?.removeAttribute('open');
+  const current = (href) => (pathname === href ? 'page' : undefined);
 
   return (
     <header className="nav">
       <div className="wrap nav-row">
-        <Link href="/" className="brand" onClick={closeMenu}>
+        <Link href="/" className="brand" onClick={closeMenu} aria-current={current('/')}>
           <Mark className="brand-mark" />
           <span className="wordmark">Alamitos Technology</span>
         </Link>
 
         <nav className="navlinks" aria-label="Main">
           {links.map((l) => (
-            <Link key={l.href} href={l.href}>
+            <Link key={l.href} href={l.href} aria-current={current(l.href)}>
               {l.label}
             </Link>
           ))}
@@ -44,7 +47,7 @@ export default function Nav() {
             </summary>
             <div className="menu-panel">
               {links.map((l) => (
-                <Link key={l.href} href={l.href} onClick={closeMenu}>
+                <Link key={l.href} href={l.href} onClick={closeMenu} aria-current={current(l.href)}>
                   {l.label}
                 </Link>
               ))}

@@ -2,7 +2,7 @@
 
 Logan Thomas's own business site, Alamitos Technology (alamitostechnology.com).
 Next.js App Router, static export, no server runtime. Deploys on Vercel from
-`main` (project not yet created; see README).
+`main`; live at https://www.alamitostechnology.com.
 
 - All business facts and status flags live in `lib/site.js`. Never hardcode
   the phone, email, "LLC", or the form key in a page.

@@ -147,7 +147,12 @@ p{max-width:64ch}
 .page-head h1{margin-bottom:18px}
 
 /* ---------- Hero ---------- */
-.hero{padding:clamp(56px,9vw,120px) 0 clamp(48px,7vw,96px);border-bottom:1px solid var(--line-soft)}
+.hero{
+  padding:clamp(56px,9vw,120px) 0 clamp(48px,7vw,96px);border-bottom:1px solid var(--line-soft);
+  background:
+    radial-gradient(ellipse 60% 70% at 78% 45%,rgba(224,169,95,.16),transparent 70%),
+    var(--paper);
+}
 .hero-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:48px;align-items:center}
 .hero h1{margin-bottom:22px}
 .hero-mark{display:flex;justify-content:center}
@@ -244,3 +249,66 @@ p{max-width:64ch}
 @media (max-width:720px){.footer-grid{grid-template-columns:1fr;gap:28px}}
 
 :focus-visible{outline:3px solid var(--sea);outline-offset:3px;border-radius:4px}
+
+/* ---------- Clients ---------- */
+.clients{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 32px}
+.clients li{padding:22px 0 0;border-top:3px solid var(--sand)}
+.clients h3{font-size:19px;margin-bottom:6px}
+.clients p{color:var(--muted);font-size:17px}
+@media (max-width:900px){.clients{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.clients{grid-template-columns:1fr}}
+
+/* ---------- Examples on the services page ---------- */
+.examples{margin-top:32px;padding:22px 24px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.quiet .examples{background:var(--paper)}
+.examples .eyebrow{margin-bottom:10px}
+.examples ul{display:flex;flex-direction:column;gap:8px;font-size:17px;color:var(--muted)}
+.examples li{padding-left:18px;position:relative}
+.examples li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:8px;border-radius:50%;background:var(--sea)}
+
+/* ---------- FAQ ---------- */
+.faq{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item summary{
+  list-style:none;cursor:pointer;padding:18px 40px 18px 0;font-weight:700;font-size:19px;
+  position:relative;color:var(--ink);
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{
+  content:"";position:absolute;right:6px;top:50%;width:10px;height:10px;
+  border-right:2px solid var(--sea);border-bottom:2px solid var(--sea);
+  transform:translateY(-70%) rotate(45deg);transition:transform .2s;
+}
+.faq-item[open] summary::after{transform:translateY(-30%) rotate(225deg)}
+.faq-item summary:hover{color:var(--sea-deep)}
+.faq-item p{padding:0 0 20px;color:var(--muted);font-size:17px}
+
+/* ---------- Contact extras ---------- */
+.next-steps{margin-top:32px;display:flex;flex-direction:column;gap:10px}
+.next-steps .eyebrow{margin-top:14px;margin-bottom:6px}
+.next-steps .eyebrow:first-child{margin-top:0}
+.mini-steps{counter-reset:ms;display:flex;flex-direction:column;gap:10px}
+.mini-steps li{counter-increment:ms;position:relative;padding-left:38px;font-size:17px;color:var(--muted)}
+.mini-steps li::before{
+  content:counter(ms);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;
+  background:var(--sand);color:var(--ink);font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;
+}
+.mini-list{display:flex;flex-direction:column;gap:8px}
+.mini-list li{position:relative;padding-left:22px;font-size:17px;color:var(--muted)}
+.mini-list li::before{content:"";position:absolute;left:0;top:.65em;width:12px;height:5px;border-radius:3px;background:var(--sand)}
+
+/* ---------- Footer extras ---------- */
+.footer-tag{color:var(--on-dark-muted);font-size:15px;margin-top:10px;max-width:28ch}
+.footer-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,.9fr) minmax(0,.7fr) minmax(0,1.3fr)}
+.footer-areas p{font-size:15px;line-height:1.55}
+@media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.footer-grid{grid-template-columns:1fr}}
+
+/* ---------- Nav active state ---------- */
+.navlinks a[aria-current="page"]{color:var(--sea-deep);box-shadow:0 2px 0 var(--sand)}
+.menu-panel a[aria-current="page"]{background:var(--sand-soft)}
+
+/* ---------- Scroll reveal (only once JS has run) ---------- */
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}

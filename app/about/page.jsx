@@ -3,6 +3,7 @@ import Mark from '../../components/Mark';
 import { site } from '../../lib/site';
 
 export const metadata = {
+  alternates: { canonical: '/about' },
   title: 'About',
   description:
     'Alamitos Technology is run by Logan Thomas in Long Beach, California. One person, on site, for small businesses across Los Angeles and Orange County.',
