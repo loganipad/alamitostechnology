@@ -48,7 +48,7 @@ other author email.
 | `indexable` | false (noindex) | The site is live on the real domain and the copy is final |
 | `emailLive` | true (shown at Logan's request; mailbox not yet created, so it bounces) | Set up Google Workspace as soon as possible |
 | `staticFormsKey` | empty (no form, phone and text only) | A key is registered at staticforms.dev for the receiving address |
-| `llcActive` | false (no "LLC" anywhere) | The Secretary of State accepts the Articles, on or after January 1, 2027 |
+| `llcActive` | true (Logan's choice, September 12, 2026) | Already on; the LLC itself is planned for January 1, 2027 |
 
 ## Copy rules that must hold on every page
 
@@ -57,10 +57,11 @@ other author email.
    and "coordinating with the provider or installer." California treats the
    installs themselves as licensed C-7 contractor work and advertising them
    without a license is a misdemeanor.
-2. **No "LLC" before the LLC exists** (planned January 1, 2027), with one
-   exception Logan chose on September 12, 2026: the footer copyright line
-   reads "Alamitos Technology, LLC" via `copyrightName` in lib/site.js. The
-   `llcActive` flag still governs everywhere else; do not hardcode LLC.
+2. **LLC.** The context file said not to say "LLC" before the LLC exists
+   (planned January 1, 2027). Logan overrode that on September 12, 2026 and
+   chose to show "Alamitos Technology, LLC" wherever the legal name appears
+   with the location (footer, privacy page, page title, sharing image).
+   `llcActive: true` in lib/site.js drives it; do not hardcode LLC in pages.
 3. **No buying, selling, or trade-in of used devices** until the secondhand
    dealer license and Long Beach permit are issued. Then the line is:
    "We buy, sell, and trade in used computers and phones. California

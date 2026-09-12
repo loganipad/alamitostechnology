@@ -1,4 +1,4 @@
-import { site, areas } from '../lib/site';
+import { site, areas, legalName } from '../lib/site';
 
 // LocalBusiness structured data for local search. City and region only,
 // never a street address (the business runs from home and the address is
@@ -8,6 +8,7 @@ export default function JsonLd() {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
     name: site.name,
+    legalName,
     url: site.url,
     telephone: '+1-562-343-3990',
     ...(site.emailLive ? { email: site.email } : {}),

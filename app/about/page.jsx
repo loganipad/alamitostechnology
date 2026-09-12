@@ -6,7 +6,7 @@ export const metadata = {
   alternates: { canonical: '/about' },
   title: 'About',
   description:
-    'Alamitos Technology is run by Logan Thomas in Long Beach, California. One person, on site, for small businesses across Los Angeles and Orange County.',
+    'Alamitos Technology, LLC is run by Logan Thomas in Long Beach, California. One person, on site, for small businesses across Los Angeles and Orange County.',
 };
 
 export default function About() {
