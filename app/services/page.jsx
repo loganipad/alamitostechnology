@@ -79,7 +79,7 @@ export default function Services() {
           </p>
           <p>
             For phone, internet, and meeting room systems, we help you choose the right equipment and
-            provider and coordinate the work with them, so you never have to deal with the vendor yourself.
+            provider and deal with them on your behalf, so you never have to.
           </p>
         </div>
       </section>

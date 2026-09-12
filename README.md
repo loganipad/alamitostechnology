@@ -51,11 +51,12 @@ other author email.
 
 ## Copy rules that must hold on every page
 
-1. **No installation work.** Never say install, cable run, camera install, or
-   TV mounting. Phone, internet, and conference room work is "help choosing"
-   and "coordinating with the provider or installer." California treats the
-   installs themselves as licensed C-7 contractor work and advertising them
-   without a license is a misdemeanor.
+1. **No installation work.** Never say install, cable run, camera install,
+   TV mounting, or wiring. Do not mention installers or licensing either
+   (Logan's call, September 12, 2026). Phone, internet, and meeting room
+   work is "help choosing" and "setting up." California treats the installs
+   themselves as licensed C-7 contractor work and advertising them without a
+   license is a misdemeanor.
 2. **LLC.** The context file said not to say "LLC" before the LLC exists
    (planned January 1, 2027). Logan overrode that on September 12, 2026 and
    chose to show "Alamitos Technology, LLC" wherever the legal name appears
