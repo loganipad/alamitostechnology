@@ -36,6 +36,20 @@ export default function Services() {
                   <li key={it}>{it}</li>
                 ))}
               </ul>
+              {s.detail && (
+                <div className="detail">
+                  {s.detail.map((d) => (
+                    <div key={d.title} className="detail-group">
+                      <h3>{d.title}</h3>
+                      <ul>
+                        {d.items.map((it) => (
+                          <li key={it}>{it}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+              )}
               {s.examples && (
                 <div className="examples">
                   <p className="eyebrow">For example</p>
