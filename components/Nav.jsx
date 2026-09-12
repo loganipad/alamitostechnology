@@ -20,10 +20,11 @@ export default function Nav() {
   const closeMenu = () => menuRef.current?.removeAttribute('open');
   const current = (href) => (pathname === href ? 'page' : undefined);
 
-  // The bar's one action: the phone while it is public, otherwise email.
+  // The small-screen menu's last row: the phone while it is public,
+  // otherwise the email address. The desktop bar carries no action button.
   const action = site.phoneLive
-    ? { href: site.phoneHref, label: site.phone, menuLabel: `Call ${site.phone}` }
-    : { href: site.emailHref, label: 'Email us', menuLabel: `Email ${site.email}` };
+    ? { href: site.phoneHref, menuLabel: `Call ${site.phone}` }
+    : { href: site.emailHref, menuLabel: `Email ${site.email}` };
 
   return (
     <header className="nav">
@@ -42,9 +43,6 @@ export default function Nav() {
         </nav>
 
         <div className="navside">
-          <a href={action.href} className="btn btn-primary btn-sm nav-call">
-            {action.label}
-          </a>
           <details className="menu" ref={menuRef}>
             <summary aria-label="Menu">
               <span className="mo">Menu</span>

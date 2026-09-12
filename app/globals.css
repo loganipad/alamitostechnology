@@ -122,7 +122,6 @@ p{max-width:64ch}
 @media (max-width:820px){
   .navlinks{display:none}
   .menu{display:block}
-  .nav-call{display:none}
   .navside{margin-left:auto}
   .brand .wordmark{font-size:13px}
   .brand-mark{width:40px}
