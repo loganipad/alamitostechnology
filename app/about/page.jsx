@@ -1,12 +1,12 @@
-import Link from 'next/link';
 import Mark from '../../components/Mark';
+import Cta from '../../components/Cta';
 import { site } from '../../lib/site';
 
 export const metadata = {
   alternates: { canonical: '/about' },
   title: 'About',
   description:
-    'Alamitos Technology, LLC is run by Logan Thomas in Long Beach, California. One person, on site, for small businesses across Los Angeles and Orange County.',
+    'Alamitos Technology, LLC is run by Logan Thomas in Long Beach, California, for small businesses across Los Angeles and Orange County.',
 };
 
 export default function About() {
@@ -37,7 +37,7 @@ export default function About() {
               and one number to call when something breaks.
             </p>
             <p>
-              That is the whole model. One person takes your call, comes to your office, does the work, and
+              That is the whole model. One person reads your email, comes to your office, does the work, and
               stays reachable afterward. Nothing gets handed to a help desk, and nothing gets explained in
               jargon.
             </p>
@@ -64,14 +64,10 @@ export default function About() {
               things explained plainly and done once.
             </p>
             <p>
-              Reach him directly at <a href={site.phoneHref}>{site.phone}</a>
-              {site.emailLive && (
-                <>
-                  {' '}
-                  or <a href={`mailto:${site.email}`}>{site.email}</a>
-                </>
-              )}
-              .
+              Reach him at{' '}
+              {site.emailLive && <a href={site.emailHref}>{site.email}</a>}
+              {site.emailLive && site.phoneLive && ' or '}
+              {site.phoneLive && <a href={site.phoneHref}>{site.phone}</a>}.
             </p>
           </div>
         </div>
@@ -90,19 +86,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className="section cta">
-        <div className="wrap narrow center">
-          <h2>Talk to Logan.</h2>
-          <div className="actions center">
-            <a href={site.phoneHref} className="btn btn-primary">
-              Call {site.phone}
-            </a>
-            <Link href="/contact" className="btn btn-ghost">
-              Send a message
-            </Link>
-          </div>
-        </div>
-      </section>
+      <Cta title="Talk to Logan." />
     </>
   );
 }

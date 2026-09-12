@@ -20,6 +20,11 @@ export default function Nav() {
   const closeMenu = () => menuRef.current?.removeAttribute('open');
   const current = (href) => (pathname === href ? 'page' : undefined);
 
+  // The bar's one action: the phone while it is public, otherwise email.
+  const action = site.phoneLive
+    ? { href: site.phoneHref, label: site.phone, menuLabel: `Call ${site.phone}` }
+    : { href: site.emailHref, label: 'Email us', menuLabel: `Email ${site.email}` };
+
   return (
     <header className="nav">
       <div className="wrap nav-row">
@@ -37,8 +42,8 @@ export default function Nav() {
         </nav>
 
         <div className="navside">
-          <a href={site.phoneHref} className="btn btn-primary btn-sm nav-call">
-            {site.phone}
+          <a href={action.href} className="btn btn-primary btn-sm nav-call">
+            {action.label}
           </a>
           <details className="menu" ref={menuRef}>
             <summary aria-label="Menu">
@@ -51,8 +56,8 @@ export default function Nav() {
                   {l.label}
                 </Link>
               ))}
-              <a href={site.phoneHref} onClick={closeMenu}>
-                Call {site.phone}
+              <a href={action.href} onClick={closeMenu}>
+                {action.menuLabel}
               </a>
             </div>
           </details>

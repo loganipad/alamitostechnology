@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Cta from '../../components/Cta';
 import { site, services } from '../../lib/site';
 
 export const metadata = {
@@ -84,20 +84,10 @@ export default function Services() {
         </div>
       </section>
 
-      <section className="section cta">
-        <div className="wrap narrow center">
-          <h2>Not sure which of these you need?</h2>
-          <p className="lead">Call and describe the problem. Sorting that out is part of the job.</p>
-          <div className="actions center">
-            <a href={site.phoneHref} className="btn btn-primary">
-              Call {site.phone}
-            </a>
-            <Link href="/contact" className="btn btn-ghost">
-              Send a message
-            </Link>
-          </div>
-        </div>
-      </section>
+      <Cta
+        title="Not sure which of these you need?"
+        lead="Describe the problem in your own words. Sorting that out is part of the job."
+      />
     </>
   );
 }

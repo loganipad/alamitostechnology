@@ -345,3 +345,8 @@ p{max-width:64ch}
   /* keep the footer's last line clear of the bar */
   .footer{padding-bottom:calc(28px + 84px + env(safe-area-inset-bottom,0px))}
 }
+
+/* Email under the hero buttons, so the address itself is readable and copyable */
+.hero-email{margin-top:16px;font-size:18px}
+.hero-email a{font-weight:700}
+.contact-email{font-size:clamp(20px,2.8vw,30px);word-break:break-all}

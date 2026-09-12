@@ -10,13 +10,12 @@ export default function Footer() {
         <div className="footer-brand">
           <Mark className="footer-mark" reversed />
           <div className="wordmark on-dark">Alamitos Technology</div>
-          <p className="footer-tag">One person, on site, in plain language.</p>
         </div>
 
         <div className="footer-col">
           <h2 className="eyebrow">Contact</h2>
-          <a href={site.phoneHref}>{site.phone}</a>
-          {site.emailLive && <a href={`mailto:${site.email}`}>{site.email}</a>}
+          {site.emailLive && <a href={site.emailHref}>{site.email}</a>}
+          {site.phoneLive && <a href={site.phoneHref}>{site.phone}</a>}
           <p>
             {site.base}
             <br />

@@ -4,7 +4,7 @@ import { site, areas } from '../../lib/site';
 export const metadata = {
   alternates: { canonical: '/contact' },
   title: 'Contact',
-  description: `Call ${site.phone} or send a message. Alamitos Technology serves Los Angeles County and Orange County from Long Beach.`,
+  description: `Email ${site.email}. Alamitos Technology serves Los Angeles County and Orange County from Long Beach.`,
 };
 
 export default function Contact() {
@@ -14,7 +14,7 @@ export default function Contact() {
       <section className="page-head">
         <div className="wrap narrow">
           <p className="eyebrow">Contact</p>
-          <h1>The fastest way to reach us is to call.</h1>
+          <h1>{site.phoneLive ? 'The fastest way to reach us is to call.' : 'Send an email. You will hear back within a business day.'}</h1>
           <p className="lead">
             Describe what you need in a sentence or two. You will get a straight answer about whether we can
             help and what it might cost.
@@ -25,18 +25,23 @@ export default function Contact() {
       <section className="section">
         <div className="wrap split contact-grid">
           <div className="contact-card">
-            <p className="eyebrow">Phone</p>
-            <a href={site.phoneHref} className="contact-big">
-              {site.phone}
-            </a>
-            <p>Call or text. If it goes to voicemail, leave your name and number and you will hear back the same business day.</p>
-
             {site.emailLive && (
               <>
                 <p className="eyebrow">Email</p>
-                <a href={`mailto:${site.email}`} className="contact-mid">
+                <a href={site.emailHref} className="contact-big contact-email">
                   {site.email}
                 </a>
+                <p>Write in your own words. No need for the technical terms. Replies come within one business day.</p>
+              </>
+            )}
+
+            {site.phoneLive && (
+              <>
+                <p className="eyebrow">Phone</p>
+                <a href={site.phoneHref} className="contact-big">
+                  {site.phone}
+                </a>
+                <p>Call or text. If it goes to voicemail, leave your name and number and you will hear back the same business day.</p>
               </>
             )}
 
@@ -52,15 +57,15 @@ export default function Contact() {
           <div>
             {hasForm ? (
               <>
-                <p className="eyebrow">Or send a message</p>
+                <p className="eyebrow">Or send a message here</p>
                 <ContactForm />
               </>
             ) : (
               <div className="contact-note">
-                <p className="eyebrow">Prefer to write?</p>
+                <p className="eyebrow">What to put in the email</p>
                 <p>
-                  Send a text to <a href="sms:+15623433990">{site.phone}</a> with your name, your business,
-                  and what you need. Texts are answered as quickly as calls.
+                  Your name, your business, and what you need. That is all. If you have a website already,
+                  include the address.
                 </p>
               </div>
             )}
@@ -68,7 +73,7 @@ export default function Contact() {
             <div className="next-steps">
               <p className="eyebrow">What happens next</p>
               <ol className="mini-steps">
-                <li>A short conversation, in plain language, about what you need.</li>
+                <li>A short reply, in plain language, about what you need.</li>
                 <li>A visit to your office to look at what you have, if the job needs one.</li>
                 <li>A fixed price in writing before any work starts.</li>
                 <li>The work, done by the same person you first spoke with.</li>
@@ -81,7 +86,7 @@ export default function Contact() {
                 <li>How many people and computers are in the office</li>
                 <li>What is not working, or what you want to build</li>
               </ul>
-              <p className="small">None of this is required. A phone call with none of it is fine.</p>
+              <p className="small">None of this is required. A short email with none of it is fine.</p>
             </div>
           </div>
         </div>

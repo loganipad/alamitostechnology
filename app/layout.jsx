@@ -11,7 +11,7 @@ export const metadata = {
     template: `%s | ${site.name}`,
   },
   description:
-    'Alamitos Technology helps small businesses in Los Angeles and Orange County get their websites and office technology working and keep them working. One person, on site, in plain language.',
+    'Alamitos Technology helps small businesses in Los Angeles and Orange County get their websites and office technology working and keep them working.',
   robots: site.indexable ? { index: true, follow: true } : { index: false, follow: false },
   manifest: '/site.webmanifest',
   icons: {
@@ -48,12 +48,18 @@ export default function RootLayout({ children }) {
         <Nav />
         <main id="main">{children}</main>
         <Footer />
-        {/* Phones only (see .callbar in globals.css): one big button to call,
-            always on screen, for readers who would rather not hunt for it. */}
+        {/* Phones only (see .callbar in globals.css): one big button, always
+            on screen, for readers who would rather not hunt for it. */}
         <div className="callbar">
-          <a href={site.phoneHref} className="btn btn-primary btn-lg">
-            Call {site.phone}
-          </a>
+          {site.phoneLive ? (
+            <a href={site.phoneHref} className="btn btn-primary btn-lg">
+              Call {site.phone}
+            </a>
+          ) : (
+            <a href={site.emailHref} className="btn btn-primary btn-lg">
+              Email us
+            </a>
+          )}
         </div>
       </body>
     </html>

@@ -10,12 +10,12 @@ export default function JsonLd() {
     name: site.name,
     legalName,
     url: site.url,
-    telephone: '+1-562-343-3990',
+    ...(site.phoneLive ? { telephone: '+1-562-343-3990' } : {}),
     ...(site.emailLive ? { email: site.email } : {}),
     image: `${site.url}/og.png`,
     logo: `${site.url}/alamitos-mark.png`,
     description:
-      'Websites and office technology for small businesses in Los Angeles County and Orange County. One person, on site, in plain language.',
+      'Websites and office technology for small businesses in Los Angeles County and Orange County.',
     address: {
       '@type': 'PostalAddress',
       addressLocality: 'Long Beach',

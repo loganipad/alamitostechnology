@@ -55,15 +55,15 @@ export default function ContactForm() {
       </div>
 
       <div className="field">
-        <label htmlFor="f-phone">Phone</label>
-        <input id="f-phone" name="phone" type="tel" autoComplete="tel" required />
+        <label htmlFor="f-email">Email</label>
+        <input id="f-email" name="email" type="email" autoComplete="email" required />
       </div>
 
       <div className="field">
-        <label htmlFor="f-email">
-          Email<span className="opt">Optional</span>
+        <label htmlFor="f-phone">
+          Phone<span className="opt">Optional</span>
         </label>
-        <input id="f-email" name="email" type="email" autoComplete="email" />
+        <input id="f-phone" name="phone" type="tel" autoComplete="tel" />
       </div>
 
       <div className="field">
@@ -89,11 +89,12 @@ export default function ContactForm() {
           {status === 'sending' ? 'Sending' : 'Send message'}
         </button>
         <p className={'form-status' + (status === 'sent' ? ' ok' : status === 'error' ? ' err' : '')} role="status">
-          {status === 'sent' && 'Message sent. Logan will call or write back within one business day.'}
+          {status === 'sent' && 'Message sent. Logan will write back within one business day.'}
           {status === 'hold' && 'Your message was just sent. Give it a moment before sending another.'}
           {status === 'error' && (
             <>
-              The message did not go through. Please call <a href={site.phoneHref}>{site.phone}</a> instead.
+              The message did not go through. Please email{' '}
+              <a href={site.emailHref}>{site.email}</a> instead.
             </>
           )}
         </p>

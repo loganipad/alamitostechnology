@@ -19,7 +19,7 @@ export default function Privacy() {
           marketing.
         </p>
         <p>
-          To ask what we hold about you or to have it deleted, call <a href={site.phoneHref}>{site.phone}</a>.
+          To ask what we hold about you or to have it deleted, email <a href={site.emailHref}>{site.email}</a>.
         </p>
         <p className="small">{legalName}, {site.base}.</p>
       </div>
