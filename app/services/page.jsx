@@ -5,7 +5,7 @@ export const metadata = {
   alternates: { canonical: '/services' },
   title: 'Services',
   description:
-    'Websites, office IT, branding, and help choosing computers and phones for small businesses in Los Angeles and Orange County.',
+    'Websites, office technology, logos and cards, and help choosing computers and phones for small businesses in Los Angeles and Orange County.',
 };
 
 export default function Services() {
@@ -16,8 +16,9 @@ export default function Services() {
           <p className="eyebrow">Services</p>
           <h1>Everything a small office needs to get its technology working.</h1>
           <p className="lead">
-            Websites and office IT are the core of the work. Branding and device help support them. Every job
-            is handled by one person, on site, at a price agreed before work starts.
+            Websites and office technology are the heart of the work. Logos, cards, and help with new devices
+            round it out. Every job is handled by one person, at your office, at a price agreed before work
+            starts.
           </p>
         </div>
       </section>
@@ -75,8 +76,8 @@ export default function Services() {
             see the number before any work begins.
           </p>
           <p>
-            For phone, internet, and conference room systems, we help you choose the right equipment and
-            provider and coordinate the work with them, so you never have to manage the vendor yourself.
+            For phone, internet, and meeting room systems, we help you choose the right equipment and
+            provider and coordinate the work with them, so you never have to deal with the vendor yourself.
           </p>
         </div>
       </section>

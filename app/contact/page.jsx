@@ -29,7 +29,7 @@ export default function Contact() {
             <a href={site.phoneHref} className="contact-big">
               {site.phone}
             </a>
-            <p>Calls and texts. If it goes to voicemail, leave your name and number and you will hear back the same business day.</p>
+            <p>Call or text. If it goes to voicemail, leave your name and number and you will hear back the same business day.</p>
 
             {site.emailLive && (
               <>
@@ -68,7 +68,7 @@ export default function Contact() {
             <div className="next-steps">
               <p className="eyebrow">What happens next</p>
               <ol className="mini-steps">
-                <li>A short conversation about what you need and whether we are the right fit.</li>
+                <li>A short conversation, in plain language, about what you need.</li>
                 <li>A visit to your office to look at what you have, if the job needs one.</li>
                 <li>A fixed price in writing before any work starts.</li>
                 <li>The work, done by the same person you first spoke with.</li>
@@ -77,7 +77,7 @@ export default function Contact() {
               <p className="eyebrow">Helpful to have ready</p>
               <ul className="mini-list">
                 <li>Your current website address, if you have one</li>
-                <li>Where your domain and email are registered, if you know</li>
+                <li>Who you pay for your web address and email, if you know</li>
                 <li>How many people and computers are in the office</li>
                 <li>What is not working, or what you want to build</li>
               </ul>

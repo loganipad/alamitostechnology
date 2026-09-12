@@ -1,7 +1,6 @@
 import './globals.css';
 import Nav from '../components/Nav';
 import Footer from '../components/Footer';
-import Effects from '../components/Effects';
 import JsonLd from '../components/JsonLd';
 import { site, legalName } from '../lib/site';
 
@@ -49,7 +48,13 @@ export default function RootLayout({ children }) {
         <Nav />
         <main id="main">{children}</main>
         <Footer />
-        <Effects />
+        {/* Phones only (see .callbar in globals.css): one big button to call,
+            always on screen, for readers who would rather not hunt for it. */}
+        <div className="callbar">
+          <a href={site.phoneHref} className="btn btn-primary btn-lg">
+            Call {site.phone}
+          </a>
+        </div>
       </body>
     </html>
   );

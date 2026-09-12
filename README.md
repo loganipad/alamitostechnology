@@ -39,7 +39,6 @@ other author email.
 - `public/`: favicons, manifest, logo files (copied from the brand folder), og.png
 - `app/sitemap.js`, `app/robots.js`: generated at build; robots follows `indexable`
 - `components/JsonLd.jsx`: LocalBusiness structured data (city only, no street address)
-- `components/Effects.jsx`: scroll reveal, progressive enhancement only
 
 ## Status flags in lib/site.js and when to flip them
 

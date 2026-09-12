@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Mark from '../components/Mark';
-import { site, services, clients, faq } from '../lib/site';
+import { site, services, clients, faq, problems } from '../lib/site';
 
 export default function Home() {
   return (
@@ -15,11 +15,14 @@ export default function Home() {
               and office technology working and keep them working. We come to you, explain things in plain
               language, and take care of the details so you can get back to running your business.
             </p>
+            <p className="reassure">
+              You do not need to know the technical words. Just tell us what is not working.
+            </p>
             <div className="actions">
-              <a href={site.phoneHref} className="btn btn-primary">
-                Call {site.phone}
+              <a href={site.phoneHref} className="btn btn-primary btn-lg">
+                Call or text {site.phone}
               </a>
-              <Link href="/services" className="btn btn-ghost">
+              <Link href="/services" className="btn btn-ghost btn-lg">
                 See what we do
               </Link>
             </div>
@@ -30,15 +33,36 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="section problems-band">
+        <div className="wrap">
+          <div className="section-head">
+            <p className="eyebrow">Sound familiar?</p>
+            <h2>Things we hear every week.</h2>
+          </div>
+          <ul className="problems">
+            {problems.map((t) => (
+              <li key={t}>
+                <span className="quote-mark" aria-hidden="true">&ldquo;</span>
+                {t}
+              </li>
+            ))}
+          </ul>
+          <p className="problems-answer">
+            We fix all of that. Call, describe the problem in your own words, and we take it from there.
+          </p>
+        </div>
+      </section>
+
       <section className="section" id="services">
         <div className="wrap">
           <div className="section-head">
             <p className="eyebrow">What we do</p>
-            <h2>Websites and the technology an office runs on.</h2>
+            <h2>Websites, and the technology an office runs on.</h2>
+            <p className="lead">Four things we do. Most clients start with one and add the others later.</p>
           </div>
           <div className="cards">
             {services.map((s) => (
-              <Link key={s.slug} href={`/services#${s.slug}`} className="card rv">
+              <Link key={s.slug} href={`/services#${s.slug}`} className="card">
                 <h3>{s.title}</h3>
                 <p>{s.lead}</p>
                 <span className="card-more">Details</span>
@@ -55,15 +79,15 @@ export default function Home() {
             <h2>Three steps, no handoffs.</h2>
           </div>
           <ol className="steps">
-            <li className="rv">
+            <li>
               <span className="step-num">1</span>
               <h3>Call</h3>
               <p>
-                Tell us what is not working or what you want to build. You get a straight answer on whether
-                we can help and roughly what it will take.
+                Tell us what is not working, or what you want to build, in your own words. You get a straight
+                answer on whether we can help and roughly what it will cost.
               </p>
             </li>
-            <li className="rv">
+            <li>
               <span className="step-num">2</span>
               <h3>Visit</h3>
               <p>
@@ -71,7 +95,7 @@ export default function Home() {
                 work starts.
               </p>
             </li>
-            <li className="rv">
+            <li>
               <span className="step-num">3</span>
               <h3>Done, and kept that way</h3>
               <p>
@@ -90,18 +114,18 @@ export default function Home() {
             <h2>One accountable person, start to finish.</h2>
           </div>
           <ul className="reasons">
-            <li className="rv">
+            <li>
               <h3>No call centers</h3>
               <p>You talk to the person doing the work, every time. No tickets, no queue, no handoffs.</p>
             </li>
-            <li className="rv">
+            <li>
               <h3>On site, in plain language</h3>
               <p>
                 We work at your office and explain things the way you would explain them to a friend. You
                 will always know what was done and why.
               </p>
             </li>
-            <li className="rv">
+            <li>
               <h3>Website and office tech from the same hands</h3>
               <p>
                 When the same person builds your website and sets up your email, computers, and accounts,
@@ -120,7 +144,7 @@ export default function Home() {
           </div>
           <ul className="clients">
             {clients.map((c) => (
-              <li key={c.title} className="rv">
+              <li key={c.title}>
                 <h3>{c.title}</h3>
                 <p>{c.text}</p>
               </li>

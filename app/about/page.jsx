@@ -42,9 +42,9 @@ export default function About() {
               jargon.
             </p>
             <p>
-              Because the same person builds the website and sets up the office, the pieces fit. Your domain,
-              email, business listing, computers, and accounts all get set up to work with each other rather
-              than by three vendors who never talk.
+              Because the same person builds the website and sets up the office, the pieces fit. Your web
+              address, email, Google listing, computers, and accounts all get set up to work with each other,
+              instead of by three companies who never talk.
             </p>
           </div>
         </div>
