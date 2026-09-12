@@ -19,7 +19,7 @@ export default function Footer() {
           <p>
             {site.base}
             <br />
-            I will get back to you within 1 full business day.
+            Will respond within 1 full business day.
           </p>
         </div>
 

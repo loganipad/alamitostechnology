@@ -14,7 +14,7 @@ export default function Contact() {
       <section className="page-head">
         <div className="wrap narrow">
           <p className="eyebrow">Contact</p>
-          <h1>{site.phoneLive ? 'The fastest way to reach us is to call.' : 'Send an email. I will get back to you within 1 full business day.'}</h1>
+          <h1>{site.phoneLive ? 'The fastest way to reach us is to call.' : 'Send an email. Will respond within 1 full business day.'}</h1>
           <p className="lead">
             Describe what you need in a sentence or two. You will get a straight answer about whether we can
             help and what it might cost.
@@ -51,7 +51,7 @@ export default function Contact() {
             </p>
 
             <p className="eyebrow">Reply time</p>
-            <p>I will get back to you within 1 full business day.</p>
+            <p>Will respond within 1 full business day.</p>
           </div>
 
           <div>
