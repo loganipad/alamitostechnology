@@ -1,0 +1,79 @@
+# Alamitos Technology website
+
+Site for **alamitostechnology.com**. Next.js (App Router, static export), no
+server runtime, meant to deploy on Vercel from this repo the same way
+lcservice does.
+
+## Develop
+
+```
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # static export to out/
+```
+
+Requires Node 20 or newer.
+
+## Deploy (Vercel)
+
+1. vercel.com, Add New Project, import `loganipad/alamitostechnology`.
+   Framework preset Next.js, no env vars, no extra config. Every push to
+   `main` deploys.
+2. Add the domain `alamitostechnology.com` (and `www`) in the Vercel project
+   settings. Vercel shows the A record and the CNAME to add at Namecheap.
+3. At Namecheap, Advanced DNS: delete the parking URL Redirect Record on `@`
+   and the parking CNAME on `www` first, then add the A and CNAME Vercel asks
+   for. Do not touch any MX or TXT records once Google Workspace is set up.
+
+Commits must be authored as `loganipad <49549873+loganipad@users.noreply.github.com>`
+(set in this repo's local git config). Vercel blocks deployments from any
+other author email.
+
+## Where things live
+
+- `lib/site.js`: every business fact and every status flag. Edit here, not in pages.
+- `app/layout.jsx`: metadata, favicon links, nav and footer wrapper
+- `app/page.jsx`, `app/services`, `app/about`, `app/contact`, `app/privacy`
+- `app/globals.css`: all styling; brand tokens in `:root`
+- `components/`: Mark (the logo as inline SVG), Nav, Footer, ContactForm
+- `public/`: favicons, manifest, logo files (copied from the brand folder)
+
+## Status flags in lib/site.js and when to flip them
+
+| Flag | Now | Flip when |
+|---|---|---|
+| `indexable` | false (noindex) | The site is live on the real domain and the copy is final |
+| `emailLive` | false (email hidden) | The Google Workspace mailbox exists and receives mail |
+| `staticFormsKey` | empty (no form, phone and text only) | A key is registered at staticforms.dev for the receiving address |
+| `llcActive` | false (no "LLC" anywhere) | The Secretary of State accepts the Articles, on or after January 1, 2027 |
+
+## Copy rules that must hold on every page
+
+1. **No installation work.** Never say install, cable run, camera install, or
+   TV mounting. Phone, internet, and conference room work is "help choosing"
+   and "coordinating with the provider or installer." California treats the
+   installs themselves as licensed C-7 contractor work and advertising them
+   without a license is a misdemeanor.
+2. **No "LLC" before the LLC exists** (planned January 1, 2027). The
+   `llcActive` flag handles the name and footer; do not hardcode it anywhere.
+3. **No buying, selling, or trade-in of used devices** until the secondhand
+   dealer license and Long Beach permit are issued. Then the line is:
+   "We buy, sell, and trade in used computers and phones. California
+   Secondhand Dealer License No. [number]." and the number must appear with it.
+4. **No home address anywhere**, and no walk-in or shopping invitations.
+5. **Say "used," never "refurbished"** unless the manufacturer refurbished it.
+6. **No em dashes or en dashes** in any copy.
+7. **Do not name the construction client** (lcservicesllc.com) until Ed gives
+   permission. Today it is "a construction management firm in Los Angeles."
+8. No service-specific tagline. The business may branch into other industries.
+
+## Launch checklist
+
+- [ ] Google Workspace set up, mailbox receives mail, `emailLive: true`
+- [ ] Static Forms key registered, `staticFormsKey` filled in, form tested
+- [ ] Vercel project created, domain added, Namecheap records changed
+- [ ] Long Beach business license obtained (required now for paid work)
+- [ ] Confirm whether using "Alamitos Technology" before the LLC needs an LA County fictitious business name filing
+- [ ] Copy read once more against the rules above
+- [ ] `indexable: true`, push, confirm the noindex tag is gone in the live page source
+- [ ] Add an Open Graph image (1200 x 630) once there is one

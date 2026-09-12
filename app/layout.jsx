@@ -1,0 +1,48 @@
+import './globals.css';
+import Nav from '../components/Nav';
+import Footer from '../components/Footer';
+import { site, legalName } from '../lib/site';
+
+export const metadata = {
+  metadataBase: new URL(site.url),
+  title: {
+    default: `${legalName} | Websites and office technology, Long Beach`,
+    template: `%s | ${site.name}`,
+  },
+  description:
+    'Alamitos Technology helps small businesses in Los Angeles and Orange County get their websites and office technology working and keep them working. One person, on site, in plain language.',
+  robots: site.indexable ? { index: true, follow: true } : { index: false, follow: false },
+  manifest: '/site.webmanifest',
+  icons: {
+    icon: [
+      { url: '/favicon.ico', sizes: 'any' },
+      { url: '/favicon.svg', type: 'image/svg+xml' },
+    ],
+    apple: '/apple-touch-icon.png',
+  },
+  openGraph: {
+    siteName: site.name,
+    type: 'website',
+    locale: 'en_US',
+  },
+};
+
+export const viewport = {
+  themeColor: '#06333d',
+  viewportFit: 'cover',
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <body>
+        <a className="skip" href="#main">
+          Skip to content
+        </a>
+        <Nav />
+        <main id="main">{children}</main>
+        <Footer />
+      </body>
+    </html>
+  );
+}
