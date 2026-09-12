@@ -19,7 +19,7 @@ export default function Footer() {
           <p>
             {site.base}
             <br />
-            Monday to Friday, 9 am to 6 pm
+            I will get back to you within 1 full business day.
           </p>
         </div>
 

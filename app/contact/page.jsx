@@ -14,7 +14,7 @@ export default function Contact() {
       <section className="page-head">
         <div className="wrap narrow">
           <p className="eyebrow">Contact</p>
-          <h1>{site.phoneLive ? 'The fastest way to reach us is to call.' : 'Send an email. You will hear back within a business day.'}</h1>
+          <h1>{site.phoneLive ? 'The fastest way to reach us is to call.' : 'Send an email. I will get back to you within 1 full business day.'}</h1>
           <p className="lead">
             Describe what you need in a sentence or two. You will get a straight answer about whether we can
             help and what it might cost.
@@ -31,7 +31,7 @@ export default function Contact() {
                 <a href={site.emailHref} className="contact-big contact-email">
                   {site.email}
                 </a>
-                <p>Write in your own words. No need for the technical terms. Replies come within one business day.</p>
+                <p>Write in your own words. No need for the technical terms.</p>
               </>
             )}
 
@@ -50,8 +50,8 @@ export default function Contact() {
               Based in {site.base}. On-site work across {site.area}, including {areas.slice(0, 8).join(', ')}, and nearby cities.
             </p>
 
-            <p className="eyebrow">Hours</p>
-            <p>Monday to Friday, 9 am to 6 pm. Evenings and weekends by arrangement.</p>
+            <p className="eyebrow">Reply time</p>
+            <p>I will get back to you within 1 full business day.</p>
           </div>
 
           <div>

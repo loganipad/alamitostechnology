@@ -25,12 +25,6 @@ export default function JsonLd() {
     areaServed: areas.map((a) => ({ '@type': 'City', name: a })),
     founder: { '@type': 'Person', name: site.owner, jobTitle: site.ownerTitle },
     priceRange: '$$',
-    openingHoursSpecification: {
-      '@type': 'OpeningHoursSpecification',
-      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-      opens: '09:00',
-      closes: '18:00',
-    },
   };
   return (
     <script
