@@ -79,8 +79,9 @@ export default function About() {
           <div>
             <p className="eyebrow on-dark">The mark</p>
             <p>
-              A sun setting on the water, with its reflection reaching toward you. Long Beach faces the
-              sunset, and so does the work: steady, calm, and finished by the end of the day.
+              The logo is a sun setting over the water, with its reflection on the surface below. It is the
+              view from Long Beach at the end of the day, and it stands for how the work should feel: calm,
+              steady, and finished.
             </p>
           </div>
         </div>
