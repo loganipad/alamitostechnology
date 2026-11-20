@@ -13,12 +13,12 @@ export default function Home() {
       <section className="hero">
         <div className="wrap hero-grid">
           <div className="hero-text">
-            <p className="eyebrow">{site.base}</p>
+            <p className="eyebrow">{site.place}</p>
             <h1>Technology that works, from one person who handles all of it.</h1>
             <p className="lead">
-              Alamitos Technology helps small businesses in Los Angeles and Orange County get their websites
-              and office technology working and keep them working. We come to you, explain things in plain
-              language, and take care of the details so you can get back to running your business.
+              {site.base}, Alamitos Technology helps small businesses in Los Angeles and Orange County get their
+              websites and office technology working and keep them working. We come to you, explain things in
+              plain language, and take care of the details so you can get back to running your business.
             </p>
             <p className="reassure">
               You do not need to know the technical words. Just tell us what is not working.

@@ -23,18 +23,10 @@ export default function Footer() {
           )}
           {site.phoneLive && <a href={site.phoneHref}>{site.phone}</a>}
           <p>
-            {site.base}
+            {site.city}
             <br />
             Will respond within 1 full business day.
           </p>
-        </div>
-
-        <div className="footer-col">
-          <h2 className="eyebrow">Pages</h2>
-          <Link href="/services">Services</Link>
-          <Link href="/about">About</Link>
-          <Link href="/contact">Contact</Link>
-          <Link href="/privacy">Privacy</Link>
         </div>
 
         <div className="footer-col footer-areas">
@@ -44,7 +36,8 @@ export default function Footer() {
       </div>
       <div className="wrap footer-legal">
         <p>
-          &copy; {year} {site.copyrightName}. {site.base}.
+          <span>&copy; {year} {site.copyrightName}.</span>
+          <Link href="/privacy">Privacy</Link>
         </p>
       </div>
     </footer>
