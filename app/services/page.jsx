@@ -25,9 +25,9 @@ export default function Services() {
       </section>
 
       {services.map((s, i) => (
-        <section key={s.slug} id={s.slug} className={'section service' + (i % 2 ? ' quiet' : '')}>
-          <div className="wrap split">
-            <div>
+        <section key={s.slug} id={s.slug} className={'section service' + (i % 2 ? ' quiet' : '') + (s.detail ? ' service-stack' : '')}>
+          <div className={s.detail ? 'wrap' : 'wrap split'}>
+            <div className="service-intro">
               <p className="eyebrow">0{i + 1}</p>
               <h2>{s.title}</h2>
               <p className="lead">{s.lead}</p>

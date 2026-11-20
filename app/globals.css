@@ -173,8 +173,7 @@ p{max-width:64ch}
 .card:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 30px rgba(6,51,61,.10)}
 .card p{color:var(--muted);font-size:18px;flex:1}
 .card-more{font-size:15px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--sea-deep)}
-@media (max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:560px){.cards{grid-template-columns:1fr}}
+@media (max-width:740px){.cards{grid-template-columns:1fr}}
 
 .rates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .rate{
@@ -242,6 +241,11 @@ p{max-width:64ch}
   content:"";position:absolute;left:0;top:.55em;width:16px;height:6px;border-radius:3px;background:var(--sand);
 }
 .service .lead{margin-top:4px}
+.service-stack .service-intro{max-width:40rem;margin-bottom:36px}
+.service-stack .detail{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:900px){
+  .service-stack .detail{grid-template-columns:1fr 1fr}
+}
 
 .prose p+p{margin-top:16px}
 .prose h1{margin-bottom:22px}
@@ -255,7 +259,18 @@ p{max-width:64ch}
 @media (max-width:640px){.about-mark{grid-template-columns:1fr}.about-sun{width:140px}}
 
 /* ---------- Contact ---------- */
-.contact-grid{align-items:start}
+.contact-top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px 56px;align-items:start}
+.contact-facts{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;
+  margin-top:48px;padding-top:36px;border-top:1px solid var(--line);
+}
+.contact-follow{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 64px;
+  margin-top:48px;padding-top:36px;border-top:1px solid var(--line);
+}
+@media (max-width:820px){
+  .contact-top,.contact-facts,.contact-follow{grid-template-columns:1fr}
+}
 .contact-card{display:flex;flex-direction:column;gap:6px}
 .contact-card .eyebrow{margin-top:26px;margin-bottom:6px}
 .contact-card .eyebrow:first-child{margin-top:0}
@@ -349,15 +364,10 @@ p{max-width:64ch}
 
 /* ---------- Footer extras ---------- */
 .footer-tag{color:var(--on-dark-muted);font-size:16px;margin-top:10px;max-width:28ch}
-.footer-grid{grid-template-columns:minmax(15rem,1fr) minmax(17rem,1.15fr) minmax(16rem,1.7fr)}
+.footer-grid{grid-template-columns:minmax(14rem,1fr) minmax(16rem,1.35fr) auto;align-items:start}
 .footer-areas p{font-size:16px;line-height:1.55}
 @media (max-width:900px){
-  .footer-grid{grid-template-columns:1fr 1fr}
-  .footer-areas{grid-column:1 / -1}
-}
-@media (max-width:560px){
-  .footer-grid{grid-template-columns:1fr}
-  .footer-areas{grid-column:auto}
+  .footer-grid{grid-template-columns:1fr;gap:28px}
 }
 
 /* ---------- Nav active state ---------- */
@@ -371,7 +381,9 @@ p{max-width:64ch}
 .detail-group ul{display:flex;flex-direction:column;gap:7px}
 .detail-group li{position:relative;padding-left:16px;font-size:18px;color:var(--muted);line-height:1.5}
 .detail-group li::before{content:"";position:absolute;left:0;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--sea)}
-@media (max-width:640px){.detail{grid-template-columns:1fr}}
+@media (max-width:640px){
+  .detail,.service-stack .detail{grid-template-columns:1fr}
+}
 
 /* ---------- Reassurance line under the hero ---------- */
 .reassure{margin-top:18px;font-size:19px;font-weight:700;color:var(--ink)}

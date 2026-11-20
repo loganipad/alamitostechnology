@@ -24,51 +24,36 @@ export default function Contact() {
       </section>
 
       <section className="section">
-        <div className="wrap split contact-grid">
-          <div className="contact-card">
-            {site.emailLive && (
-              <>
-                <p className="eyebrow">Email</p>
-                <a href={site.emailHref} className="contact-big contact-email">
-                  {site.email.split('@')[0]}@<wbr />
-                  {site.email.split('@')[1]}
-                </a>
-                <p>Write in your own words. No need for the technical terms.</p>
-              </>
-            )}
+        <div className="wrap">
+          <div className="contact-top">
+            <div className="contact-card">
+              {site.emailLive && (
+                <>
+                  <p className="eyebrow">Email</p>
+                  <a href={site.emailHref} className="contact-big contact-email">
+                    {site.email.split('@')[0]}@<wbr />
+                    {site.email.split('@')[1]}
+                  </a>
+                  <p>Write in your own words. No need for the technical terms.</p>
+                </>
+              )}
 
-            {site.phoneLive && (
-              <>
-                <p className="eyebrow">Phone</p>
-                <a href={site.phoneHref} className="contact-big">
-                  {site.phone}
-                </a>
-                <p>Call or text. If it goes to voicemail, leave your name and number and you will hear back the same business day.</p>
-              </>
-            )}
+              {site.phoneLive && (
+                <>
+                  <p className="eyebrow">Phone</p>
+                  <a href={site.phoneHref} className="contact-big">
+                    {site.phone}
+                  </a>
+                  <p>Call or text. If it goes to voicemail, leave your name and number and you will hear back the same business day.</p>
+                </>
+              )}
+            </div>
 
-            <p className="eyebrow">Service area</p>
-            <p>
-              {site.base}. We come to offices across {site.area}.
-            </p>
-
-            <p className="eyebrow">Drive fee</p>
-            <p>
-              A drive within {drive.withinMiles} miles is ${drive.withinDollars}. Each mile of driving past
-              that is ${drive.perMileDollars}.{' '}
-              <Link href="/pricing#calculator">Check an address.</Link>
-            </p>
-
-            <p className="eyebrow">Reply time</p>
-            <p>Within one full business day.</p>
-          </div>
-
-          <div>
             {hasForm ? (
-              <>
+              <div>
                 <p className="eyebrow">Or send a message here</p>
                 <ContactForm />
-              </>
+              </div>
             ) : (
               <div className="contact-note">
                 <p className="eyebrow">What to put in the email</p>
@@ -78,8 +63,31 @@ export default function Contact() {
                 </p>
               </div>
             )}
+          </div>
 
-            <div className="next-steps">
+          <div className="contact-facts">
+            <div>
+              <p className="eyebrow">Service area</p>
+              <p>
+                {site.base}. We come to offices across {site.area}.
+              </p>
+            </div>
+            <div>
+              <p className="eyebrow">Drive fee</p>
+              <p>
+                A drive within {drive.withinMiles} miles is ${drive.withinDollars}. Each mile of driving past
+                that is ${drive.perMileDollars}.{' '}
+                <Link href="/pricing#calculator">Check an address.</Link>
+              </p>
+            </div>
+            <div>
+              <p className="eyebrow">Reply time</p>
+              <p>Within one full business day.</p>
+            </div>
+          </div>
+
+          <div className="contact-follow">
+            <div>
               <p className="eyebrow">What happens next</p>
               <ol className="mini-steps">
                 <li>A short reply, in plain language, about what you need.</li>
@@ -87,7 +95,8 @@ export default function Contact() {
                 <li>A price in writing before any work starts.</li>
                 <li>The work gets finished, and you know where to write if something changes.</li>
               </ol>
-
+            </div>
+            <div>
               <p className="eyebrow">Helpful to have ready</p>
               <ul className="mini-list">
                 <li>Your current website address, if you have one</li>
