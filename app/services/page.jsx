@@ -1,12 +1,12 @@
 import Link from 'next/link';
 import Cta from '../../components/Cta';
-import { services } from '../../lib/site';
+import { drive, rates, services, site } from '../../lib/site';
 
 export const metadata = {
   alternates: { canonical: '/services' },
   title: 'Services',
   description:
-    'Websites, office technology, and help choosing computers and phones for small businesses in Los Angeles and Orange County.',
+    `Websites, office technology, and help choosing computers and phones for small businesses in ${site.area}.`,
 };
 
 export default function Services() {
@@ -74,9 +74,10 @@ export default function Services() {
           <p className="eyebrow on-dark">Good to know</p>
           <h2>How pricing works</h2>
           <p>
-            Basic tech support is $35 an hour. IT work starts at $65 an hour, and the rate depends on the job.
-            Websites and office setups are quoted as a fixed price for the project. A drive within 7 miles of
-            downtown Long Beach is $5, then $1 a mile. Miles are driving distance, not a straight line. You
+            Basic tech support is {rates[0].amount} {rates[0].unit}. IT work starts at {rates[1].amount} an hour,
+            and the rate depends on the job. Websites and office setups are quoted as a fixed price for the
+            project. A drive within {drive.withinMiles} miles of downtown Long Beach is ${drive.withinDollars},
+            then ${drive.perMileDollars} a mile. Miles are driving distance, not a straight line. You
             will see the number before any work begins.{' '}
             <Link href="/pricing">See the general rates.</Link>
           </p>

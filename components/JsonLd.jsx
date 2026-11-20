@@ -23,7 +23,10 @@ export default function JsonLd() {
       addressCountry: 'US',
     },
     areaServed: areas.map((a) => ({ '@type': 'City', name: a })),
-    founder: { '@type': 'Person', name: site.owner, jobTitle: site.ownerTitle },
+    founder: [
+      { '@type': 'Person', name: site.owner },
+      { '@type': 'Person', name: site.partnerFirst },
+    ],
     priceRange: '$$',
   };
   return (

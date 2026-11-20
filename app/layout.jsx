@@ -11,7 +11,7 @@ export const metadata = {
     template: `%s | ${site.name}`,
   },
   description:
-    'Alamitos Technology helps small businesses in Los Angeles and Orange County get their websites and office technology working and keep them working.',
+    `Alamitos Technology helps small businesses in ${site.area} get their websites and office technology working and keep them working.`,
   robots: site.indexable ? { index: true, follow: true } : { index: false, follow: false },
   manifest: '/site.webmanifest',
   icons: {

@@ -93,7 +93,7 @@ export default function Contact() {
                 <li>A short reply, in plain language, about what you need.</li>
                 <li>A visit to your office to look at what you have, if the job needs one.</li>
                 <li>A price in writing before any work starts.</li>
-                <li>The work gets finished, and you know where to write if something changes.</li>
+                <li>The two of us finish the work, and you write to us if something changes.</li>
               </ol>
             </div>
             <div>

@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Cta from '../../components/Cta';
 import DriveCalculator from '../../components/DriveCalculator';
-import { drive, driveFee, rates } from '../../lib/site';
+import { drive, driveFee, rates, site } from '../../lib/site';
 
 export const metadata = {
   alternates: { canonical: '/pricing' },
@@ -64,7 +64,7 @@ export default function Pricing() {
             <p className="eyebrow">Calculator</p>
             <h2>Enter an address. See the drive fee.</h2>
             <p className="lead">
-              Type a street and city in Los Angeles County or Orange County, or click the map. The number is
+              Type a street and city in {site.area}, or click the map. The number is
               the driving route from {drive.origin}, not a straight line on the map.
             </p>
           </div>

@@ -25,7 +25,7 @@ export default function Footer() {
           <p>
             {site.city}
             <br />
-            Will respond within 1 full business day.
+            Will respond within one full business day.
           </p>
         </div>
 

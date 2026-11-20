@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import 'leaflet/dist/leaflet.css';
-import { drive, driveFee } from '../lib/site';
+import { drive, driveFee, site } from '../lib/site';
 import { inServiceArea, serviceCounties } from '../lib/driveArea';
 
 function money(amount) {
@@ -211,13 +211,13 @@ export default function DriveCalculator() {
           ref={mapEl}
           className="drive-map"
           role="application"
-          aria-label="Map of Los Angeles County and Orange County. Click to plot a point, or enter an address above."
+          aria-label={`Map of ${site.area}. Click to plot a point, or enter an address above.`}
         />
         <div className="drive-result" aria-live="polite">
           {result.status === 'idle' && (
             <>
               <p className="eyebrow">Drive fee</p>
-              <p>Enter an address, or click a spot in Los Angeles County or Orange County.</p>
+              <p>Enter an address, or click a spot in {site.area}.</p>
             </>
           )}
           {result.status === 'searching' && (
@@ -255,13 +255,13 @@ export default function DriveCalculator() {
             <>
               <p className="eyebrow">Outside the area</p>
               {result.place && <p className="drive-place">{result.place}</p>}
-              <p>That address is outside Los Angeles County and Orange County.</p>
+              <p>That address is outside {site.area}.</p>
             </>
           )}
           {result.status === 'here' && (
             <>
               <p className="eyebrow">Starting point</p>
-              <p>That is the corner of Long Beach Boulevard and 3rd Street. There is no drive from there.</p>
+              <p>That is {drive.origin}. There is no drive from there.</p>
             </>
           )}
           {result.status === 'error' && (

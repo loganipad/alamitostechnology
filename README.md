@@ -37,7 +37,7 @@ other author email.
 - `app/globals.css`: all styling; brand tokens in `:root`
 - `components/`: Mark (stand-in logo as inline SVG; a real logo is coming), Nav, Footer, ContactForm
 - `public/`: favicons, manifest, stand-in logo files, og.png
-- Partners: Logan Thomas and his friend Corey. The site still names only Logan. Do not add Corey until his name and role are supplied, and do not treat the sun mark as the final logo.
+- Partners: Logan Thomas and Corey. Public pages say "Logan and Corey". Do not invent Corey's last name, title, or bio. Do not write the practice as one person. Do not treat the sun mark as the final logo.
 - `app/sitemap.js`, `app/robots.js`: generated at build; robots follows `indexable`
 - `components/JsonLd.jsx`: LocalBusiness structured data (city only, no street address)
 
