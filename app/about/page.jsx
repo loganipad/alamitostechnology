@@ -66,14 +66,14 @@ export default function About() {
       <section className="section">
         <div className="wrap split">
           <div>
-            <p className="eyebrow">{site.ownerTitle}</p>
-            <h2>{site.owner}</h2>
+            <p className="eyebrow">Who</p>
+            <h2>Logan and Corey.</h2>
           </div>
           <div className="prose">
             <p>
-              Logan lives in downtown Long Beach and works with small businesses across {site.area}. He
-              builds their websites and sets up the technology their offices run on. Recent work includes the
-              website and full office setup for a construction management firm in Los Angeles.
+              Alamitos Technology is the two of us, based out of Long Beach. We work with small businesses
+              across {site.area}. Recent work includes the website and full office setup for a construction
+              management firm in Los Angeles.
             </p>
             <p>
               Write to <a href={site.emailHref}>{site.email}</a>. You will hear back within one full business
