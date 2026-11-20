@@ -29,7 +29,8 @@ export default function Contact() {
               <>
                 <p className="eyebrow">Email</p>
                 <a href={site.emailHref} className="contact-big contact-email">
-                  {site.email}
+                  {site.email.split('@')[0]}@<wbr />
+                  {site.email.split('@')[1]}
                 </a>
                 <p>Write in your own words. No need for the technical terms.</p>
               </>
