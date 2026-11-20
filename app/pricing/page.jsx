@@ -6,7 +6,7 @@ export const metadata = {
   alternates: { canonical: '/pricing' },
   title: 'Pricing',
   description:
-    'Basic tech support is $35 an hour. IT work starts at $65 an hour. A drive within 7 miles of downtown Long Beach is $5, then $1 a mile.',
+    'Basic tech support is $35 an hour. IT work starts at $65 an hour. A drive within 7 miles of downtown Long Beach is $5, then $1 a mile. Miles are driving distance.',
 };
 
 export default function Pricing() {
@@ -48,12 +48,12 @@ export default function Pricing() {
       <section className="section quiet">
         <div className="wrap narrow prose">
           <p className="eyebrow">Driving out</p>
-          <h2>A trip within {drive.withinMiles} miles is ${drive.withinDollars}.</h2>
+          <h2>A drive within {drive.withinMiles} miles is ${drive.withinDollars}.</h2>
           <p>
-            That covers anywhere within {drive.withinMiles} miles of downtown Long Beach, on top of the hourly
-            rate. Each mile past {drive.withinMiles} is ${drive.perMileDollars} more. Distance is measured from {drive.origin}.
+            That is driving distance, not a straight line on the map, and it is on top of the hourly rate.
+            Each mile of driving past {drive.withinMiles} is ${drive.perMileDollars} more. The route starts at {drive.origin}.
           </p>
-          <p>A stop 4 miles away is ${driveFee(4)}. A stop 12 miles away is ${driveFee(12)}.</p>
+          <p>A 4 mile drive is ${driveFee(4)}. A 12 mile drive is ${driveFee(12)}.</p>
           <p className="eyebrow">Projects</p>
           <h2>Websites are quoted as one price.</h2>
           <p>
