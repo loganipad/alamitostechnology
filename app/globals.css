@@ -176,6 +176,17 @@ p{max-width:64ch}
 @media (max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.cards{grid-template-columns:1fr}}
 
+.rates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.rate{
+  display:flex;flex-direction:column;gap:14px;padding:32px 28px;background:var(--surface);
+  border:1px solid var(--line);border-top:4px solid var(--sand);border-radius:12px;
+}
+.rate h2{font-size:clamp(26px,3vw,32px)}
+.rate .price{font-size:clamp(44px,5vw,64px);font-weight:700;letter-spacing:-.03em;line-height:1;color:var(--ink)}
+.rate .price span{display:block;margin-top:8px;font-size:18px;font-weight:500;letter-spacing:0;color:var(--muted)}
+.rate p{color:var(--muted)}
+@media (max-width:700px){.rates{grid-template-columns:1fr}}
+
 /* ---------- Steps ---------- */
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;counter-reset:step}
 .steps li{padding-top:18px;border-top:1px solid var(--on-dark-line)}

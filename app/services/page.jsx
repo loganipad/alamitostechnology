@@ -1,5 +1,6 @@
+import Link from 'next/link';
 import Cta from '../../components/Cta';
-import { site, services } from '../../lib/site';
+import { services } from '../../lib/site';
 
 export const metadata = {
   alternates: { canonical: '/services' },
@@ -73,9 +74,9 @@ export default function Services() {
           <p className="eyebrow on-dark">Good to know</p>
           <h2>How pricing works</h2>
           <p>
-            Websites and office setups are quoted as a fixed price for the project. Support after that is
-            billed by the hour or on a simple monthly plan, whichever fits how often you need help. You will
-            see the number before any work begins.
+            Basic tech support is $35 an hour. IT work starts at $65 an hour, and the rate depends on the job.
+            Websites and office setups are quoted as a fixed price for the project. You will see the number
+            before any work begins. <Link href="/pricing">See the general rates.</Link>
           </p>
           <p>
             For phone, internet, and meeting room systems, we help you choose the right equipment and
