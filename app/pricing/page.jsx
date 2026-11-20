@@ -1,12 +1,12 @@
 import Link from 'next/link';
 import Cta from '../../components/Cta';
-import { rates } from '../../lib/site';
+import { drive, driveFee, rates } from '../../lib/site';
 
 export const metadata = {
   alternates: { canonical: '/pricing' },
   title: 'Pricing',
   description:
-    'Basic tech support is $35 an hour. IT work starts at $65 an hour, and the rate depends on the job.',
+    'Basic tech support is $35 an hour. IT work starts at $65 an hour. A drive within 7 miles of downtown Long Beach is $5, then $1 a mile.',
 };
 
 export default function Pricing() {
@@ -47,6 +47,13 @@ export default function Pricing() {
 
       <section className="section quiet">
         <div className="wrap narrow prose">
+          <p className="eyebrow">Driving out</p>
+          <h2>A trip within {drive.withinMiles} miles is ${drive.withinDollars}.</h2>
+          <p>
+            That covers anywhere within {drive.withinMiles} miles of downtown Long Beach, on top of the hourly
+            rate. Each mile past {drive.withinMiles} is ${drive.perMileDollars} more. Distance is measured from {drive.origin}.
+          </p>
+          <p>A stop 4 miles away is ${driveFee(4)}. A stop 12 miles away is ${driveFee(12)}.</p>
           <p className="eyebrow">Projects</p>
           <h2>Websites are quoted as one price.</h2>
           <p>

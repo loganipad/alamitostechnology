@@ -211,6 +211,9 @@ p{max-width:64ch}
 
 .prose p+p{margin-top:16px}
 .prose h1{margin-bottom:22px}
+.prose h2{margin-bottom:12px}
+.prose .eyebrow{margin-top:36px}
+.prose .eyebrow:first-child{margin-top:0}
 
 /* ---------- About mark band ---------- */
 .about-mark{display:grid;grid-template-columns:200px 1fr;gap:40px;align-items:center}

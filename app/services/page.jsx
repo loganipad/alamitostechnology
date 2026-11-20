@@ -75,8 +75,9 @@ export default function Services() {
           <h2>How pricing works</h2>
           <p>
             Basic tech support is $35 an hour. IT work starts at $65 an hour, and the rate depends on the job.
-            Websites and office setups are quoted as a fixed price for the project. You will see the number
-            before any work begins. <Link href="/pricing">See the general rates.</Link>
+            Websites and office setups are quoted as a fixed price for the project. A drive within 7 miles of
+            downtown Long Beach is $5, then $1 a mile. You will see the number before any work begins.{' '}
+            <Link href="/pricing">See the general rates.</Link>
           </p>
           <p>
             For phone, internet, and meeting room systems, we help you choose the right equipment and
