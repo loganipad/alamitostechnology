@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Mark from './Mark';
-import { site, areas } from '../lib/site';
+import { site } from '../lib/site';
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -31,7 +31,7 @@ export default function Footer() {
 
         <div className="footer-col footer-areas">
           <h2 className="eyebrow">Areas served</h2>
-          <p>{areas.join(', ')}, and the rest of {site.area}.</p>
+          <p>{site.area}</p>
         </div>
       </div>
       <div className="wrap footer-legal">

@@ -1,5 +1,5 @@
 import ContactForm from '../../components/ContactForm';
-import { site, areas } from '../../lib/site';
+import { site } from '../../lib/site';
 
 export const metadata = {
   alternates: { canonical: '/contact' },
@@ -47,7 +47,7 @@ export default function Contact() {
 
             <p className="eyebrow">Service area</p>
             <p>
-              {site.base}. On-site work across {site.area}, including {areas.slice(0, 8).join(', ')}, and nearby cities.
+              {site.base}. On-site work across {site.area}.
             </p>
 
             <p className="eyebrow">Reply time</p>
