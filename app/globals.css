@@ -97,7 +97,8 @@ p{max-width:64ch}
 .nav-row{display:flex;align-items:center;gap:24px;min-height:76px}
 .brand{display:flex;align-items:center;gap:14px;color:var(--ink)}
 .brand:hover{text-decoration:none}
-.brand-mark{width:46px;height:auto}
+.mark{display:inline-block;line-height:1.15;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+.brand-mark{font-size:32px}
 .brand .wordmark{font-size:15px}
 .navlinks{display:flex;gap:28px;margin-left:auto}
 .navlinks a{color:var(--ink);font-weight:500;font-size:16px}
@@ -124,7 +125,7 @@ p{max-width:64ch}
   .menu{display:block}
   .navside{margin-left:auto}
   .brand .wordmark{font-size:13px}
-  .brand-mark{width:40px}
+  .brand-mark{font-size:28px}
 }
 @media (max-width:400px){
   .brand .wordmark{font-size:11px;letter-spacing:.14em}
@@ -156,11 +157,11 @@ p{max-width:64ch}
 .hero-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:48px;align-items:center}
 .hero h1{margin-bottom:22px}
 .hero-mark{display:flex;justify-content:center}
-.hero-sun{width:min(100%,340px);height:auto}
+.hero-sun{font-size:clamp(120px,18vw,200px)}
 @media (max-width:820px){
   .hero-grid{grid-template-columns:1fr}
   .hero-mark{order:-1;justify-content:flex-start}
-  .hero-sun{width:150px}
+  .hero-sun{font-size:96px}
 }
 
 /* ---------- Cards ---------- */
@@ -303,7 +304,7 @@ p{max-width:64ch}
 .footer a{color:var(--on-dark)}
 .footer-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:40px}
 .footer-brand .wordmark{font-size:14px;margin-top:16px}
-.footer-mark{width:64px;height:auto}
+.footer-mark{font-size:48px}
 .footer-col{display:flex;flex-direction:column;gap:8px;font-size:17px;min-width:0}
 .footer-col a{min-width:0}
 .footer-email{display:block;max-width:100%;font-size:16px;line-height:1.35}

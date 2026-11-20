@@ -9,7 +9,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="wrap footer-grid">
         <div className="footer-brand">
-          <Mark className="footer-mark" reversed />
+          <Mark className="footer-mark" />
           <div className="wordmark on-dark">Alamitos Technology</div>
         </div>
 

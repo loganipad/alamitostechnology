@@ -1,23 +1,15 @@
-// Stand-in mark until the real logo is delivered: a sand half sun on a
-// waterline with three tapering reflection bars. Do not redraw it. Only the
-// waterline colour changes on dark grounds (reversed), where it takes the
-// paper colour.
-export default function Mark({ className = '', reversed = false, title = 'Alamitos Technology' }) {
-  const line = reversed ? '#f8f6f1' : '#06333d';
+// The logo is the palm tree emoji. It renders in the visitor's own emoji
+// font, so do not replace it with a drawn tree.
+export default function Mark({ className = '', title = 'Alamitos Technology' }) {
+  const labelled = Boolean(title);
   return (
-    <svg
-      className={className}
-      viewBox="5 29 90 59"
-      role="img"
-      aria-label={title}
-      xmlns="http://www.w3.org/2000/svg"
+    <span
+      className={className ? `mark ${className}` : 'mark'}
+      role={labelled ? 'img' : undefined}
+      aria-label={labelled ? title : undefined}
+      aria-hidden={labelled ? undefined : true}
     >
-      <title>{title}</title>
-      <path fill="#e0a95f" d="M26,54 A24,24 0 0,1 74,54 Z" />
-      <rect fill={line} x="6" y="54" width="88" height="6" rx="3" />
-      <rect fill="#e0a95f" x="38" y="64" width="24" height="4.5" rx="2.25" />
-      <rect fill="#e0a95f" x="40" y="73" width="20" height="4.5" rx="2.25" />
-      <rect fill="#e0a95f" x="43" y="82" width="14" height="4.5" rx="2.25" />
-    </svg>
+      🌴
+    </span>
   );
 }
