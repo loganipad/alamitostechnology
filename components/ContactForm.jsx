@@ -89,7 +89,7 @@ export default function ContactForm() {
           {status === 'sending' ? 'Sending' : 'Send message'}
         </button>
         <p className={'form-status' + (status === 'sent' ? ' ok' : status === 'error' ? ' err' : '')} role="status">
-          {status === 'sent' && 'Message sent. Logan will write back within one business day.'}
+          {status === 'sent' && 'Message sent. You will hear back within one full business day.'}
           {status === 'hold' && 'Your message was just sent. Give it a moment before sending another.'}
           {status === 'error' && (
             <>

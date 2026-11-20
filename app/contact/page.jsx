@@ -1,10 +1,11 @@
+import Link from 'next/link';
 import ContactForm from '../../components/ContactForm';
-import { site } from '../../lib/site';
+import { drive, site } from '../../lib/site';
 
 export const metadata = {
   alternates: { canonical: '/contact' },
   title: 'Contact',
-  description: `Email ${site.email}. Alamitos Technology serves Los Angeles County and Orange County from Long Beach.`,
+  description: `Email ${site.email}. Alamitos Technology is based out of Long Beach and works across Los Angeles County and Orange County.`,
 };
 
 export default function Contact() {
@@ -14,9 +15,9 @@ export default function Contact() {
       <section className="page-head">
         <div className="wrap narrow">
           <p className="eyebrow">Contact</p>
-          <h1>{site.phoneLive ? 'The fastest way to reach us is to call.' : 'Send an email. Will respond within 1 full business day.'}</h1>
+          <h1>{site.phoneLive ? 'The fastest way to reach us is to call.' : 'Send an email.'}</h1>
           <p className="lead">
-            Describe what you need in a sentence or two. You will get a straight answer about whether we can
+            You will hear back within one full business day, with a straight answer about whether we can
             help and what it might cost.
           </p>
         </div>
@@ -48,11 +49,18 @@ export default function Contact() {
 
             <p className="eyebrow">Service area</p>
             <p>
-              {site.base}. On-site work across {site.area}.
+              {site.base}. We come to offices across {site.area}.
+            </p>
+
+            <p className="eyebrow">Drive fee</p>
+            <p>
+              A drive within {drive.withinMiles} miles is ${drive.withinDollars}. Each mile of driving past
+              that is ${drive.perMileDollars}.{' '}
+              <Link href="/pricing#calculator">Check an address.</Link>
             </p>
 
             <p className="eyebrow">Reply time</p>
-            <p>Will respond within 1 full business day.</p>
+            <p>Within one full business day.</p>
           </div>
 
           <div>
@@ -76,8 +84,8 @@ export default function Contact() {
               <ol className="mini-steps">
                 <li>A short reply, in plain language, about what you need.</li>
                 <li>A visit to your office to look at what you have, if the job needs one.</li>
-                <li>A fixed price in writing before any work starts.</li>
-                <li>The work, done by the same person you first spoke with.</li>
+                <li>A price in writing before any work starts.</li>
+                <li>The work gets finished, and you know where to write if something changes.</li>
               </ol>
 
               <p className="eyebrow">Helpful to have ready</p>
