@@ -6,7 +6,7 @@ export const metadata = {
   alternates: { canonical: '/services' },
   title: 'Services',
   description:
-    'Websites, office technology, logos and cards, and help choosing computers and phones for small businesses in Los Angeles and Orange County.',
+    'Websites, office technology, and help choosing computers and phones for small businesses in Los Angeles and Orange County.',
 };
 
 export default function Services() {
@@ -17,9 +17,9 @@ export default function Services() {
           <p className="eyebrow">Services</p>
           <h1>Everything a small office needs to get its technology working.</h1>
           <p className="lead">
-            Websites and office technology are the heart of the work. Logos, cards, and help with new devices
-            round it out. Every job is handled by one person, at your office, at a price agreed before work
-            starts.
+            Websites and office technology are the heart of the work. Help choosing and setting up computers
+            and phones rounds it out. Every job is handled by one person, at your office, at a price agreed
+            before work starts.
           </p>
         </div>
       </section>

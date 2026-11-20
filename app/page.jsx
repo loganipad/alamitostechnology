@@ -68,7 +68,7 @@ export default function Home() {
           <div className="section-head">
             <p className="eyebrow">What we do</p>
             <h2>Websites, and the technology an office runs on.</h2>
-            <p className="lead">Four things we do. Most clients start with one and add the others later.</p>
+            <p className="lead">Three things we do. Most clients start with one and add the others later.</p>
           </div>
           <div className="cards">
             {services.map((s) => (
