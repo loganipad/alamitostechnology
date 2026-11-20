@@ -47,7 +47,7 @@ export default function Contact() {
 
             <p className="eyebrow">Service area</p>
             <p>
-              Based in {site.base}. On-site work across {site.area}, including {areas.slice(0, 8).join(', ')}, and nearby cities.
+              {site.base}. On-site work across {site.area}, including {areas.slice(0, 8).join(', ')}, and nearby cities.
             </p>
 
             <p className="eyebrow">Reply time</p>

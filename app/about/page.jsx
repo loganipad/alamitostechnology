@@ -6,7 +6,7 @@ export const metadata = {
   alternates: { canonical: '/about' },
   title: 'About',
   description:
-    'Alamitos Technology, LLC is run by Logan Thomas in Long Beach, California, for small businesses across Los Angeles and Orange County.',
+    'Alamitos Technology, LLC is run by Logan Thomas, based out of Long Beach, California, for small businesses across Los Angeles and Orange County.',
 };
 
 export default function About() {
@@ -17,7 +17,7 @@ export default function About() {
           <p className="eyebrow">About</p>
           <h1>A small technology practice in Long Beach.</h1>
           <p className="lead">
-            Alamitos Technology is run by {site.owner} from Long Beach, California. The name comes from
+            Alamitos Technology is run by {site.owner}, based out of Long Beach, California. The name comes from
             Alamitos Bay and Alamitos Avenue in Long Beach, and from the city of Los Alamitos in Orange
             County, a nod to both counties the business serves.
           </p>

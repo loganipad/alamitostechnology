@@ -13,7 +13,7 @@ export default function Home() {
       <section className="hero">
         <div className="wrap hero-grid">
           <div className="hero-text">
-            <p className="eyebrow">Long Beach, California</p>
+            <p className="eyebrow">{site.base}</p>
             <h1>Technology that works, from one person who handles all of it.</h1>
             <p className="lead">
               Alamitos Technology helps small businesses in Los Angeles and Orange County get their websites

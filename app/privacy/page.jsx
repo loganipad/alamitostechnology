@@ -21,7 +21,7 @@ export default function Privacy() {
         <p>
           To ask what we hold about you or to have it deleted, email <a href={site.emailHref}>{site.email}</a>.
         </p>
-        <p className="small">{legalName}, {site.base}.</p>
+        <p className="small">{legalName}. {site.base}.</p>
       </div>
     </section>
   );

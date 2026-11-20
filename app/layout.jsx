@@ -27,7 +27,7 @@ export const metadata = {
     type: 'website',
     locale: 'en_US',
     url: '/',
-    images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Alamitos Technology, LLC, Long Beach, California' }],
+    images: [{ url: '/og.png', width: 1200, height: 630, alt: `${legalName}. ${site.base}` }],
   },
   twitter: { card: 'summary_large_image', images: ['/og.png'] },
 };
