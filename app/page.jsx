@@ -16,9 +16,9 @@ export default function Home() {
             <p className="eyebrow">{site.place}</p>
             <h1>Technology that works, handled by {site.ownerFirst} and {site.partnerFirst}.</h1>
             <p className="lead">
-              {site.base}, Alamitos Technology helps small businesses in {site.area} get their
-              websites and office technology working and keep them working. We come to you, explain things in
-              plain language, and take care of the details so you can get back to running your business.
+              {site.base}, Alamitos Technology helps people at home and small businesses in {site.area} get
+              their websites and technology working and keep them working. We come to you, explain things in
+              plain language, and take care of the details so you can get back to what you were doing.
             </p>
             <p className="reassure">
               You do not need to know the technical words. Just tell us what is not working.
@@ -67,7 +67,7 @@ export default function Home() {
         <div className="wrap">
           <div className="section-head">
             <p className="eyebrow">What we do</p>
-            <h2>Websites, and the technology an office runs on.</h2>
+            <h2>Websites, and the technology a home or office runs on.</h2>
             <p className="lead">Three things we do. Most clients start with one and add the others later.</p>
           </div>
           <div className="cards">
@@ -101,7 +101,7 @@ export default function Home() {
               <span className="step-num">2</span>
               <h3>Visit</h3>
               <p>
-                We come to your office, look at what you have, and agree on a plan and a price before any
+                We come to your home or office, look at what you have, and agree on a plan and a price before any
                 work starts.
               </p>
             </li>
@@ -130,12 +130,12 @@ export default function Home() {
             <li>
               <h3>On site, in plain language</h3>
               <p>
-                We work at your office and explain things the way you would explain them to a friend. You
+                We work at your home or office and explain things the way you would explain them to a friend. You
                 will always know what was done and why.
               </p>
             </li>
             <li>
-              <h3>Website and office tech from the same practice</h3>
+              <h3>Website and technology from the same practice</h3>
               <p>
                 We build your website and set up your email, computers, and accounts. Everything fits
                 together, and nothing falls between two vendors.
@@ -149,7 +149,7 @@ export default function Home() {
         <div className="wrap">
           <div className="section-head">
             <p className="eyebrow">Who we help</p>
-            <h2>Small offices that want a small practice to call.</h2>
+            <h2>Homes, personal use, and small offices.</h2>
           </div>
           <ul className="clients">
             {clients.map((c) => (
@@ -179,7 +179,7 @@ export default function Home() {
           <div>
             <p className="eyebrow">Common questions</p>
             <h2>Before you get in touch.</h2>
-            <p className="lead">Short answers to what most owners ask first.</p>
+            <p className="lead">Short answers to what people ask first.</p>
           </div>
           <div className="faq">
             {faq.map((f) => (

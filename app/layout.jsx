@@ -7,11 +7,11 @@ import { site, legalName } from '../lib/site';
 export const metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${legalName} | Websites and office technology, Long Beach`,
+    default: `${legalName} | Websites and technology for home and work, Long Beach`,
     template: `%s | ${site.name}`,
   },
   description:
-    `Alamitos Technology helps small businesses in ${site.area} get their websites and office technology working and keep them working.`,
+    `Alamitos Technology helps people at home and small businesses in ${site.area} get their websites and technology working and keep them working.`,
   robots: site.indexable ? { index: true, follow: true } : { index: false, follow: false },
   manifest: '/site.webmanifest',
   icons: {

@@ -15,7 +15,7 @@ export default function JsonLd() {
     image: `${site.url}/og.png`,
     logo: `${site.url}/alamitos-mark.png`,
     description:
-      'Websites and office technology for small businesses in Los Angeles County and Orange County.',
+      'Websites and technology for homes, personal use, and small businesses in Los Angeles County and Orange County.',
     address: {
       '@type': 'PostalAddress',
       addressLocality: 'Long Beach',

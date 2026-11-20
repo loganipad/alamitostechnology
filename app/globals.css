@@ -320,8 +320,7 @@ p{max-width:64ch}
 .clients li{padding:22px 0 0;border-top:3px solid var(--sand)}
 .clients h3{font-size:19px;margin-bottom:6px}
 .clients p{color:var(--muted);font-size:18px}
-@media (max-width:900px){.clients{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:560px){.clients{grid-template-columns:1fr}}
+@media (max-width:740px){.clients{grid-template-columns:1fr}}
 
 /* ---------- Examples on the services page ---------- */
 .examples{margin-top:32px;padding:22px 24px;background:var(--surface);border:1px solid var(--line);border-radius:12px}

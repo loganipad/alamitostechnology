@@ -5,7 +5,7 @@ import { drive, site } from '../../lib/site';
 export const metadata = {
   alternates: { canonical: '/contact' },
   title: 'Contact',
-  description: `Email ${site.email}. Alamitos Technology is based out of Long Beach and works across Los Angeles County and Orange County.`,
+  description: `Email ${site.email}. Alamitos Technology comes to homes and offices across ${site.area}. ${site.base}.`,
 };
 
 export default function Contact() {
@@ -58,7 +58,7 @@ export default function Contact() {
               <div className="contact-note">
                 <p className="eyebrow">What to put in the email</p>
                 <p>
-                  Your name, your business, and what you need. That is all. If you have a website already,
+                  Your name, and what you need. A business name if you have one. That is all. If you have a website already,
                   include the address.
                 </p>
               </div>
@@ -69,7 +69,7 @@ export default function Contact() {
             <div>
               <p className="eyebrow">Service area</p>
               <p>
-                {site.base}. We come to offices across {site.area}.
+                {site.base}. We come to homes and offices across {site.area}.
               </p>
             </div>
             <div>
@@ -91,7 +91,7 @@ export default function Contact() {
               <p className="eyebrow">What happens next</p>
               <ol className="mini-steps">
                 <li>A short reply, in plain language, about what you need.</li>
-                <li>A visit to your office to look at what you have, if the job needs one.</li>
+                <li>A visit to your home or office to look at what you have, if the job needs one.</li>
                 <li>A price in writing before any work starts.</li>
                 <li>The two of us finish the work, and you write to us if something changes.</li>
               </ol>
@@ -101,7 +101,7 @@ export default function Contact() {
               <ul className="mini-list">
                 <li>Your current website address, if you have one</li>
                 <li>Who you pay for your web address and email, if you know</li>
-                <li>How many people and computers are in the office</li>
+                <li>How many people and computers, at home or in the office</li>
                 <li>What is not working, or what you want to build</li>
               </ul>
               <p className="small">None of this is required. A short email with none of it is fine.</p>

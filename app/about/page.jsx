@@ -6,7 +6,7 @@ export const metadata = {
   alternates: { canonical: '/about' },
   title: 'About',
   description:
-    'Alamitos Technology helps small businesses in Los Angeles County and Orange County with websites and office technology. Based out of Long Beach, California.',
+    `Alamitos Technology helps people at home and small businesses in ${site.area} with websites and technology. ${site.base}.`,
 };
 
 export default function About() {
@@ -17,8 +17,8 @@ export default function About() {
           <p className="eyebrow">About</p>
           <h1>A small technology practice, based out of Long Beach.</h1>
           <p className="lead">
-            {site.name} helps small businesses in {site.area} get their websites and office technology
-            working, and keep them working. The name comes from Alamitos Bay and Alamitos Avenue in Long
+            {site.name} helps people at home and small businesses in {site.area} get their websites and
+            technology working, and keep them working. The name comes from Alamitos Bay and Alamitos Avenue in Long
             Beach, and from the city of Los Alamitos in Orange County.
           </p>
         </div>
@@ -28,7 +28,7 @@ export default function About() {
         <div className="wrap split">
           <div>
             <p className="eyebrow">The idea</p>
-            <h2>Most small businesses do not need an IT department.</h2>
+            <h2>Most people do not need an IT department.</h2>
           </div>
           <div className="prose">
             <p>
@@ -37,8 +37,8 @@ export default function About() {
               help desk.
             </p>
             <p>
-              The website, the email, the computers, and the accounts are set up to work together, instead
-              of by three companies who never talk.
+              That is true for a house and for a small business. The website, the email, the computers, and
+              the accounts are set up to work together, instead of by three companies who never talk.
             </p>
           </div>
         </div>
@@ -48,7 +48,7 @@ export default function About() {
         <div className="wrap">
           <div className="section-head">
             <p className="eyebrow">The work</p>
-            <h2>Websites, office technology, and computers and phones.</h2>
+            <h2>Websites, home and office technology, and computers and phones.</h2>
             <p className="lead">That is the practice. Most clients start with one and add the others later.</p>
           </div>
           <div className="cards">
@@ -71,8 +71,8 @@ export default function About() {
           </div>
           <div className="prose">
             <p>
-              Alamitos Technology is the two of us, based out of Long Beach. We work with small businesses
-              across {site.area}. Recent work includes the website and full office setup for a construction
+              Alamitos Technology is the two of us, based out of Long Beach. We work with people at home and
+              with small businesses across {site.area}. Recent work includes the website and full office setup for a construction
               management firm in Los Angeles.
             </p>
             <p>

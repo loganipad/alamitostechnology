@@ -80,7 +80,7 @@ export default function ContactForm() {
           name="message"
           rows={5}
           required
-          placeholder="A new website for our shop, and our office Wi-Fi keeps dropping."
+          placeholder="A new computer at home, or the Wi-Fi at our shop keeps dropping."
         />
       </div>
 

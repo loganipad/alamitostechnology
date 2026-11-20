@@ -6,7 +6,7 @@ export const metadata = {
   alternates: { canonical: '/services' },
   title: 'Services',
   description:
-    `Websites, office technology, and help choosing computers and phones for small businesses in ${site.area}.`,
+    `Websites, home and office technology, and help choosing computers and phones for homes and small businesses in ${site.area}.`,
 };
 
 export default function Services() {
@@ -15,11 +15,11 @@ export default function Services() {
       <section className="page-head">
         <div className="wrap narrow">
           <p className="eyebrow">Services</p>
-          <h1>Everything a small office needs to get its technology working.</h1>
+          <h1>Technology that works at home, and in a small office.</h1>
           <p className="lead">
-            Websites and office technology are the heart of the work. Help choosing and setting up computers
-            and phones rounds it out. The two of us handle every job, at your office, at a price agreed
-            before work starts.
+            Websites and home technology are the heart of the work, along with the technology an office runs
+            on. Help choosing and setting up computers and phones rounds it out. The two of us handle every
+            job, at your home or office, at a price agreed before work starts.
           </p>
         </div>
       </section>
@@ -75,7 +75,7 @@ export default function Services() {
           <h2>How pricing works</h2>
           <p>
             Basic tech support is {rates[0].amount} {rates[0].unit}. IT work starts at {rates[1].amount} an hour,
-            and the rate depends on the job. Websites and office setups are quoted as a fixed price for the
+            and the rate depends on the job. Websites and home or office setups are quoted as a fixed price for the
             project. A drive within {drive.withinMiles} miles of downtown Long Beach is ${drive.withinDollars},
             then ${drive.perMileDollars} a mile. Miles are driving distance, not a straight line. You
             will see the number before any work begins.{' '}

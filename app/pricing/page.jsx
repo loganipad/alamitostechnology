@@ -77,7 +77,7 @@ export default function Pricing() {
           <p className="eyebrow">Projects</p>
           <h2>Websites are quoted as one price.</h2>
           <p>
-            A new website, or a full office setup, is a fixed price for the whole project. The quote comes
+            A new website, or a full setup at home or in the office, is a fixed price for the whole project. The quote comes
             after a short conversation, before any work starts.
           </p>
           <p>
