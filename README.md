@@ -75,7 +75,7 @@ other author email.
 
 ## Launch checklist
 
-- [ ] Google Workspace set up so logan@alamitostechnology.com actually receives mail (it is already shown on the site)
+- [ ] Google Workspace set up so contact@alamitostechnology.com actually receives mail (it is already shown on the site)
 - [ ] Static Forms key registered, `staticFormsKey` filled in, form tested
 - [ ] Vercel project created, domain added, Namecheap records changed
 - [ ] Long Beach business license obtained (required now for paid work)
