@@ -18,7 +18,7 @@ export default function Services() {
           <h1>Everything a small office needs to get its technology working.</h1>
           <p className="lead">
             Websites and office technology are the heart of the work. Help choosing and setting up computers
-            and phones rounds it out. Every job is handled by one person, at your office, at a price agreed
+            and phones rounds it out. The two of us handle every job, at your office, at a price agreed
             before work starts.
           </p>
         </div>

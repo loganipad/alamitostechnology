@@ -14,9 +14,9 @@ export default function Home() {
         <div className="wrap hero-grid">
           <div className="hero-text">
             <p className="eyebrow">{site.place}</p>
-            <h1>Technology that works, from one person who handles all of it.</h1>
+            <h1>Technology that works, handled by Logan and Corey.</h1>
             <p className="lead">
-              {site.base}, Alamitos Technology helps small businesses in Los Angeles and Orange County get their
+              {site.base}, Alamitos Technology helps small businesses in {site.area} get their
               websites and office technology working and keep them working. We come to you, explain things in
               plain language, and take care of the details so you can get back to running your business.
             </p>
@@ -86,7 +86,7 @@ export default function Home() {
         <div className="wrap">
           <div className="section-head">
             <p className="eyebrow on-dark">How it works</p>
-            <h2>Three steps, no handoffs.</h2>
+            <h2>Three steps, and you stay with us.</h2>
           </div>
           <ol className="steps">
             <li>
@@ -109,8 +109,7 @@ export default function Home() {
               <span className="step-num">3</span>
               <h3>Done, and kept that way</h3>
               <p>
-                The work gets finished by the same person you first spoke with. Afterward you have one person
-                to reach when anything changes.
+                We finish the work ourselves. Afterward you write to the two of us when anything changes.
               </p>
             </li>
           </ol>
@@ -121,12 +120,12 @@ export default function Home() {
         <div className="wrap split">
           <div>
             <p className="eyebrow">Why Alamitos</p>
-            <h2>One accountable person, start to finish.</h2>
+            <h2>Two people, start to finish.</h2>
           </div>
           <ul className="reasons">
             <li>
               <h3>No call centers</h3>
-              <p>You talk to the person doing the work, every time. No tickets, no queue, no handoffs.</p>
+              <p>You talk to Logan or Corey, every time. No tickets, no queue, and no one else in the middle.</p>
             </li>
             <li>
               <h3>On site, in plain language</h3>
@@ -136,10 +135,10 @@ export default function Home() {
               </p>
             </li>
             <li>
-              <h3>Website and office tech from the same hands</h3>
+              <h3>Website and office tech from the same practice</h3>
               <p>
-                When the same person builds your website and sets up your email, computers, and accounts,
-                everything fits together and nothing falls between two vendors.
+                We build your website and set up your email, computers, and accounts. Everything fits
+                together, and nothing falls between two vendors.
               </p>
             </li>
           </ul>
@@ -150,7 +149,7 @@ export default function Home() {
         <div className="wrap">
           <div className="section-head">
             <p className="eyebrow">Who we help</p>
-            <h2>Small offices that want one person to call on.</h2>
+            <h2>Small offices that want a small practice to call.</h2>
           </div>
           <ul className="clients">
             {clients.map((c) => (
@@ -169,8 +168,8 @@ export default function Home() {
           <h2>A construction management firm in Los Angeles</h2>
           <p>
             A new website, business email, and the office technology behind it: computers, a meeting room
-            system, and phones chosen and set up so the whole office works together and the owner has one
-            person to reach.
+            system, and phones chosen and set up so the whole office works together. When something changes,
+            the owner writes to us.
           </p>
         </div>
       </section>
