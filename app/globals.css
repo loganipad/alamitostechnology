@@ -187,6 +187,21 @@ p{max-width:64ch}
 .rate p{color:var(--muted)}
 @media (max-width:700px){.rates{grid-template-columns:1fr}}
 
+.calculator-block{display:flex;flex-direction:column;gap:16px}
+.address-form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:end}
+.address-form label{grid-column:1 / -1;font-size:14px;font-weight:700;letter-spacing:.04em;color:var(--ink)}
+.address-form input{
+  font:inherit;font-size:17px;padding:12px 14px;border:1.5px solid var(--line);border-radius:8px;
+  background:var(--surface);color:var(--ink);width:100%;min-width:0;
+}
+.address-form input:focus{outline:none;border-color:var(--sea);box-shadow:0 0 0 3px rgba(15,154,168,.18)}
+.address-matches{display:flex;flex-direction:column;gap:8px}
+.address-matches button{
+  text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:8px;
+  padding:12px 14px;font:inherit;font-size:17px;color:var(--ink);cursor:pointer;
+}
+.address-matches button:hover{border-color:var(--sea);background:var(--paper-2)}
+.drive-place{font-weight:700;color:var(--ink)}
 .calculator{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(240px,.85fr);gap:24px;align-items:stretch}
 .drive-map{height:520px;border-radius:12px;border:1px solid var(--line);background:var(--paper-2);z-index:0}
 .drive-map img,.drive-map svg{max-width:none}
@@ -204,6 +219,7 @@ p{max-width:64ch}
   .calculator{grid-template-columns:1fr}
   .drive-map{height:380px}
 }
+@media (max-width:560px){.address-form{grid-template-columns:1fr}}
 
 /* ---------- Steps ---------- */
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;counter-reset:step}

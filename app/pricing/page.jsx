@@ -62,10 +62,10 @@ export default function Pricing() {
         <div className="wrap">
           <div className="section-head">
             <p className="eyebrow">Calculator</p>
-            <h2>Plot a point. See the drive fee.</h2>
+            <h2>Enter an address. See the drive fee.</h2>
             <p className="lead">
-              Click anywhere in Los Angeles County or Orange County. The number is the driving route from{' '}
-              {drive.origin}, not a straight line on the map.
+              Type a street and city in Los Angeles County or Orange County, or click the map. The number is
+              the driving route from {drive.origin}, not a straight line on the map.
             </p>
           </div>
           <DriveCalculator />
