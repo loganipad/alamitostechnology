@@ -241,7 +241,9 @@ p{max-width:64ch}
 .footer-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:40px}
 .footer-brand .wordmark{font-size:14px;margin-top:16px}
 .footer-mark{width:64px;height:auto}
-.footer-col{display:flex;flex-direction:column;gap:8px;font-size:17px}
+.footer-col{display:flex;flex-direction:column;gap:8px;font-size:17px;min-width:0}
+.footer-col a{min-width:0}
+.footer-email{display:block;max-width:100%;font-size:16px;line-height:1.35}
 .footer-col .eyebrow{color:var(--sand);margin-bottom:6px}
 .footer-col p{color:var(--on-dark-muted)}
 .footer-legal{margin-top:40px;padding-top:20px;border-top:1px solid var(--on-dark-line);font-size:15px}
@@ -299,9 +301,9 @@ p{max-width:64ch}
 
 /* ---------- Footer extras ---------- */
 .footer-tag{color:var(--on-dark-muted);font-size:16px;margin-top:10px;max-width:28ch}
-.footer-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,.9fr) minmax(0,.7fr) minmax(0,1.3fr)}
+.footer-grid{grid-template-columns:minmax(15.5rem,1.1fr) minmax(16.5rem,1.25fr) minmax(6.5rem,.65fr) minmax(12rem,1.4fr)}
 .footer-areas p{font-size:16px;line-height:1.55}
-@media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:1080px){.footer-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.footer-grid{grid-template-columns:1fr}}
 
 /* ---------- Nav active state ---------- */

@@ -4,6 +4,7 @@ import { site, areas } from '../lib/site';
 
 export default function Footer() {
   const year = new Date().getFullYear();
+  const [emailName, emailDomain] = site.email.split('@');
   return (
     <footer className="footer">
       <div className="wrap footer-grid">
@@ -14,7 +15,12 @@ export default function Footer() {
 
         <div className="footer-col">
           <h2 className="eyebrow">Contact</h2>
-          {site.emailLive && <a href={site.emailHref}>{site.email}</a>}
+          {site.emailLive && (
+            <a href={site.emailHref} className="footer-email">
+              {emailName}@<wbr />
+              {emailDomain}
+            </a>
+          )}
           {site.phoneLive && <a href={site.phoneHref}>{site.phone}</a>}
           <p>
             {site.base}
