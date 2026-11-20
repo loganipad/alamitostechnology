@@ -35,8 +35,9 @@ other author email.
 - `app/layout.jsx`: metadata, favicon links, nav and footer wrapper
 - `app/page.jsx`, `app/services`, `app/about`, `app/contact`, `app/privacy`
 - `app/globals.css`: all styling; brand tokens in `:root`
-- `components/`: Mark (the logo as inline SVG), Nav, Footer, ContactForm
-- `public/`: favicons, manifest, logo files (copied from the brand folder), og.png
+- `components/`: Mark (stand-in logo as inline SVG; a real logo is coming), Nav, Footer, ContactForm
+- `public/`: favicons, manifest, stand-in logo files, og.png
+- Partners: Logan Thomas and his friend Corey. The site still names only Logan. Do not add Corey until his name and role are supplied, and do not treat the sun mark as the final logo.
 - `app/sitemap.js`, `app/robots.js`: generated at build; robots follows `indexable`
 - `components/JsonLd.jsx`: LocalBusiness structured data (city only, no street address)
 

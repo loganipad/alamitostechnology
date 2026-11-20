@@ -1,7 +1,7 @@
-// The approved mark ("R4, glitter column"): a sand half sun on a waterline
-// with three tapering reflection bars. Geometry matches logo/alamitos-mark.svg
-// in the brand folder exactly; only the waterline colour changes on dark
-// grounds (reversed), where it takes the paper colour.
+// Stand-in mark until the real logo is delivered: a sand half sun on a
+// waterline with three tapering reflection bars. Do not redraw it. Only the
+// waterline colour changes on dark grounds (reversed), where it takes the
+// paper colour.
 export default function Mark({ className = '', reversed = false, title = 'Alamitos Technology' }) {
   const line = reversed ? '#f8f6f1' : '#06333d';
   return (
