@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Cta from '../../components/Cta';
+import DriveCalculator from '../../components/DriveCalculator';
 import { drive, driveFee, rates } from '../../lib/site';
 
 export const metadata = {
@@ -54,6 +55,25 @@ export default function Pricing() {
             Each mile of driving past {drive.withinMiles} is ${drive.perMileDollars} more. The route starts at {drive.origin}.
           </p>
           <p>A 4 mile drive is ${driveFee(4)}. A 12 mile drive is ${driveFee(12)}.</p>
+        </div>
+      </section>
+
+      <section className="section" id="calculator">
+        <div className="wrap">
+          <div className="section-head">
+            <p className="eyebrow">Calculator</p>
+            <h2>Plot a point. See the drive fee.</h2>
+            <p className="lead">
+              Click anywhere in Los Angeles County or Orange County. The number is the driving route from{' '}
+              {drive.origin}, not a straight line on the map.
+            </p>
+          </div>
+          <DriveCalculator />
+        </div>
+      </section>
+
+      <section className="section quiet">
+        <div className="wrap narrow prose">
           <p className="eyebrow">Projects</p>
           <h2>Websites are quoted as one price.</h2>
           <p>
