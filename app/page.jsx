@@ -14,11 +14,11 @@ export default function Home() {
         <div className="wrap hero-grid">
           <div className="hero-text">
             <p className="eyebrow">{site.place}</p>
-            <h1>Technology that works, handled by the two of us.</h1>
+            <h1>Websites, computers, and Wi-Fi, at your home or office.</h1>
             <p className="lead">
-              {site.base}, Alamitos Technology helps people at home and small businesses in {site.area} get
-              their websites and technology working and keep them working. We come to you, explain things in
-              plain language, and take care of the details so you can get back to what you were doing.
+              {site.base}, the two of us help people at home and small businesses in {site.area} get their
+              websites and technology working and keep them working. We come to you, explain things in plain
+              language, and take care of the details so you can get back to what you were doing.
             </p>
             <p className="reassure">
               You do not need to know the technical words. Just tell us what is not working.
@@ -149,7 +149,7 @@ export default function Home() {
         <div className="wrap">
           <div className="section-head">
             <p className="eyebrow">Who we help</p>
-            <h2>Homes, personal use, and small offices.</h2>
+            <h2>Small businesses we work with.</h2>
           </div>
           <ul className="clients">
             {clients.map((c) => (
@@ -165,11 +165,11 @@ export default function Home() {
       <section className="section">
         <div className="wrap narrow">
           <p className="eyebrow">Recent work</p>
-          <h2>A construction management firm in Los Angeles</h2>
+          <h2>Limpus Construction Services</h2>
           <p>
-            A new website, business email, and the office technology behind it: computers, a meeting room
-            system, and phones chosen and set up so the whole office works together. When something changes,
-            the owner writes to us.
+            A website built from scratch for a preconstruction firm in Los Angeles. It shows the work, the
+            projects, and a way to get in touch.{' '}
+            <a href="https://lcservicesllc.com">lcservicesllc.com</a>
           </p>
         </div>
       </section>

@@ -70,8 +70,9 @@ other author email.
 4. **No home address anywhere**, and no walk-in or shopping invitations.
 5. **Say "used," never "refurbished"** unless the manufacturer refurbished it.
 6. **No em dashes or en dashes** in any copy.
-7. **Do not name the construction client** (lcservicesllc.com) until Ed gives
-   permission. Today it is "a construction management firm in Los Angeles."
+7. The construction website may be named and linked: Limpus Construction
+   Services, https://lcservicesllc.com. Do not publish that client's phone,
+   email, or office address.
 8. No service-specific tagline. The business may branch into other industries.
 
 ## Launch checklist

@@ -72,8 +72,8 @@ export default function About() {
           <div className="prose">
             <p>
               Alamitos Technology is the two of us, based out of Long Beach. We work with people at home and
-              with small businesses across {site.area}. Recent work includes the website and full office setup for a construction
-              management firm in Los Angeles.
+              with small businesses across {site.area}. Recent work includes the website we built from scratch
+              for Limpus Construction Services, a preconstruction firm in Los Angeles.
             </p>
             <p>
               Write to <a href={site.emailHref}>{site.email}</a>. You will hear back within one full business
