@@ -14,7 +14,7 @@ export default function Home() {
         <div className="wrap hero-grid">
           <div className="hero-text">
             <p className="eyebrow">{site.place}</p>
-            <h1>Technology that works, handled by {site.ownerFirst} and {site.partnerFirst}.</h1>
+            <h1>Technology that works, handled by the two of us.</h1>
             <p className="lead">
               {site.base}, Alamitos Technology helps people at home and small businesses in {site.area} get
               their websites and technology working and keep them working. We come to you, explain things in
@@ -125,7 +125,7 @@ export default function Home() {
           <ul className="reasons">
             <li>
               <h3>No call centers</h3>
-              <p>You talk to {site.ownerFirst} or {site.partnerFirst}, every time. No tickets, no queue, and no one else in the middle.</p>
+              <p>You talk to the two of us, every time. No tickets, no queue, and no one else in the middle.</p>
             </li>
             <li>
               <h3>On site, in plain language</h3>

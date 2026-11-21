@@ -67,7 +67,7 @@ export default function About() {
         <div className="wrap split">
           <div>
             <p className="eyebrow">Who</p>
-            <h2>{site.ownerFirst} and {site.partnerFirst}.</h2>
+            <h2>The two of us.</h2>
           </div>
           <div className="prose">
             <p>
