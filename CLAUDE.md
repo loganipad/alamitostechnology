@@ -11,8 +11,9 @@ runtime. Deploys on Vercel from `main`; live at https://www.alamitostechnology.c
   offers, no address, no em or en dashes, no client name without permission,
   no tagline).
 - The logo is the palm tree emoji in `components/Mark.jsx` and `public/`.
-  Do not redraw it as an illustration. Keep the current colors: ink #06333d,
-  sea #0f9aa8, sand #e0a95f, paper #f8f6f1, Helvetica Neue, wordmark bold
+  Do not redraw it as an illustration. Colors are palm green and trunk brown:
+  ink #143528, frond #2e8a4e, link #1b6b3c, trunk #d4924a, paper #f6f3e8.
+  Helvetica Neue, wordmark bold
   uppercase letterspaced .2em.
 - Corey is a partner. Public pages say "Logan and Corey", first names only.
   Do not invent Corey's last name, title, or bio, and do not write the

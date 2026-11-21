@@ -43,9 +43,9 @@ export default function DriveCalculator() {
 
       const counties = L.geoJSON(serviceCounties, {
         style: {
-          color: '#0c7e8a',
+          color: '#1b6b3c',
           weight: 2,
-          fillColor: '#e0a95f',
+          fillColor: '#2e8a4e',
           fillOpacity: 0.16,
         },
       }).addTo(map);
@@ -54,9 +54,9 @@ export default function DriveCalculator() {
       const start = [drive.originLat, drive.originLng];
       L.circleMarker(start, {
         radius: 8,
-        color: '#06333d',
+        color: '#143528',
         weight: 2,
-        fillColor: '#e0a95f',
+        fillColor: '#d4924a',
         fillOpacity: 1,
       })
         .addTo(map)
@@ -70,9 +70,9 @@ export default function DriveCalculator() {
         if (destination) destination.remove();
         destination = L.circleMarker([lat, lng], {
           radius: 7,
-          color: '#f8f6f1',
+          color: '#f6f3e8',
           weight: 2,
-          fillColor: '#06333d',
+          fillColor: '#143528',
           fillOpacity: 1,
         }).addTo(map);
         if (routeLine) {
@@ -104,7 +104,7 @@ export default function DriveCalculator() {
           const miles = Math.round((route.distance / 1609.344) * 10) / 10;
           routeLine = L.polyline(
             route.geometry.coordinates.map(([lo, la]) => [la, lo]),
-            { color: '#0f9aa8', weight: 5, opacity: 0.95 }
+            { color: '#2e8a4e', weight: 5, opacity: 0.95 }
           ).addTo(map);
           map.fitBounds(L.latLngBounds([start, [lat, lng]]), { padding: [32, 32], maxZoom: 13 });
           if (miles < 0.1) {

@@ -1,22 +1,21 @@
-/* Alamitos Technology. Brand tokens from the brand folder, unchanged:
-   ink #06333d, sea #0f9aa8, sand #e0a95f, paper #f8f6f1. Type is Helvetica
-   Neue with Helvetica and Arial as fallbacks (no webfont). Teal on paper is
-   about 3:1, so it is used for large text, labels and accents only; body
-   copy is always ink. */
+/* Alamitos Technology. Palm palette: deep frond green, trunk brown, warm sand.
+   Type is Helvetica Neue with Helvetica and Arial as fallbacks (no webfont).
+   The brighter frond green is for large labels only. Links use sea-deep
+   (about 5.9:1 on paper). Body copy is always ink. */
 :root{
-  --paper:#f8f6f1;
-  --paper-2:#efeae0;
-  --surface:#fffdf9;
-  --line:#d9d2c3;
-  --line-soft:#e7e1d4;
-  --ink:#06333d;
-  --ink-2:#0b4451;
-  --muted:#2f4a53;      /* 8.9:1 on paper; secondary text must still be easy to read */
-  --sea:#0f9aa8;
-  --sea-deep:#0c7e8a;      /* 4.6:1 on paper, for small link text */
-  --sand:#e0a95f;
-  --sand-soft:rgba(224,169,95,.18);
-  --on-dark:#f8f6f1;
+  --paper:#f6f3e8;
+  --paper-2:#ebe4d2;
+  --surface:#fffdf8;
+  --line:#d5ccb6;
+  --line-soft:#e6dfce;
+  --ink:#143528;
+  --ink-2:#1b4634;
+  --muted:#2a4a3a;      /* 8.8:1 on paper; secondary text must still be easy to read */
+  --sea:#2e8a4e;
+  --sea-deep:#1b6b3c;      /* 5.9:1 on paper, for small link text */
+  --sand:#d4924a;
+  --sand-soft:rgba(212,146,74,.20);
+  --on-dark:#f6f3e8;
   --on-dark-muted:rgba(248,246,241,.88);
   --on-dark-line:rgba(248,246,241,.16);
   --max:1180px;
@@ -53,8 +52,8 @@ p{max-width:64ch}
 .center{text-align:center}
 .center p{margin-left:auto;margin-right:auto}
 
-/* Eyebrow: the small teal label. Large enough (uppercase, tracked, 700) to
-   carry the 3:1 teal on paper. */
+/* Eyebrow: the small green label. Large enough (uppercase, tracked, 700)
+   to carry the frond green. */
 .eyebrow{
   font-size:14px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
   color:var(--sea-deep);margin-bottom:14px;
@@ -116,7 +115,7 @@ p{max-width:64ch}
 .menu-panel{
   position:absolute;right:0;top:calc(100% + 10px);min-width:240px;background:var(--surface);
   border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;
-  box-shadow:0 12px 40px rgba(6,51,61,.14);
+  box-shadow:0 12px 40px rgba(20,53,40,.14);
 }
 .menu-panel a{padding:12px 14px;border-radius:8px;color:var(--ink);font-weight:500;font-size:17px}
 .menu-panel a:hover{background:var(--paper-2);text-decoration:none}
@@ -151,7 +150,7 @@ p{max-width:64ch}
 .hero{
   padding:clamp(56px,9vw,120px) 0 clamp(48px,7vw,96px);border-bottom:1px solid var(--line-soft);
   background:
-    radial-gradient(ellipse 60% 70% at 78% 45%,rgba(224,169,95,.16),transparent 70%),
+    radial-gradient(ellipse 60% 70% at 78% 45%,rgba(46,138,78,.16),transparent 70%),
     var(--paper);
 }
 .hero-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:48px;align-items:center}
@@ -171,7 +170,7 @@ p{max-width:64ch}
   border:1px solid var(--line);border-top:4px solid var(--sand);border-radius:12px;color:var(--ink);
   transition:transform .15s,box-shadow .15s;
 }
-.card:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 30px rgba(6,51,61,.10)}
+.card:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 30px rgba(20,53,40,.10)}
 .card p{color:var(--muted);font-size:18px;flex:1}
 .card-more{font-size:15px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--sea-deep)}
 @media (max-width:740px){.cards{grid-template-columns:1fr}}
@@ -194,7 +193,7 @@ p{max-width:64ch}
   font:inherit;font-size:17px;padding:12px 14px;border:1.5px solid var(--line);border-radius:8px;
   background:var(--surface);color:var(--ink);width:100%;min-width:0;
 }
-.address-form input:focus{outline:none;border-color:var(--sea);box-shadow:0 0 0 3px rgba(15,154,168,.18)}
+.address-form input:focus{outline:none;border-color:var(--sea);box-shadow:0 0 0 3px rgba(46,138,78,.22)}
 .address-matches{display:flex;flex-direction:column;gap:8px}
 .address-matches button{
   text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:8px;
@@ -290,7 +289,7 @@ p{max-width:64ch}
   font:inherit;font-size:17px;padding:12px 14px;border:1.5px solid var(--line);border-radius:8px;
   background:var(--surface);color:var(--ink);width:100%;
 }
-.field input:focus,.field textarea:focus{outline:none;border-color:var(--sea);box-shadow:0 0 0 3px rgba(15,154,168,.18)}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--sea);box-shadow:0 0 0 3px rgba(46,138,78,.22)}
 .field textarea{resize:vertical;min-height:120px}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .form-send{grid-column:1 / -1;display:flex;flex-wrap:wrap;align-items:center;gap:16px}
