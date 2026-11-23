@@ -7,7 +7,7 @@ export const metadata = {
   alternates: { canonical: '/pricing' },
   title: 'Pricing',
   description:
-    'Basic tech support is $35 an hour. IT work starts at $65 an hour. A drive within 7 miles of downtown Long Beach is $5, then $1 a mile. Miles are driving distance.',
+    'Basic tech support is $35 an hour. IT work is $65 an hour. Website development is a fixed quote. A drive within 7 miles of downtown Long Beach is $5, then $1 a mile.',
 };
 
 export default function Pricing() {
@@ -18,8 +18,9 @@ export default function Pricing() {
           <p className="eyebrow">Pricing</p>
           <h1>Straightforward hourly rates.</h1>
           <p className="lead">
-            Basic tech support is $35 an hour. IT work starts at $65 an hour, and the rate depends on the job.
-            You hear the number before any work begins.
+            Basic tech support is {rates[0].amount} {rates[0].unit}. IT work is {rates[1].amount} {rates[1].unit}.
+            Both rates are flat. If a support visit turns into setup work, we stop and tell you the higher rate
+            before continuing. Website development is a fixed quote, not an hourly rate.
           </p>
         </div>
       </section>
@@ -75,10 +76,11 @@ export default function Pricing() {
       <section className="section quiet">
         <div className="wrap narrow prose">
           <p className="eyebrow">Projects</p>
-          <h2>Websites are quoted as one price.</h2>
+          <h2>A website is one fixed price.</h2>
           <p>
-            A new website, or a full setup at home or in the office, is a fixed price for the whole project. The quote comes
-            after a short conversation, before any work starts.
+            Website development is never billed by the hour. The quote covers the whole site and comes after a
+            short conversation, before any work starts. A full setup of a home or office is quoted the same way
+            when the job is too large for a single hourly visit.
           </p>
           <p>
             <Link href="/services">See what the work includes.</Link>

@@ -74,9 +74,8 @@ export default function Services() {
           <p className="eyebrow on-dark">Good to know</p>
           <h2>How pricing works</h2>
           <p>
-            Basic tech support is {rates[0].amount} {rates[0].unit}. IT work starts at {rates[1].amount} an hour,
-            and the rate depends on the job. Websites and home or office setups are quoted as a fixed price for the
-            project. A drive within {drive.withinMiles} miles of downtown Long Beach is ${drive.withinDollars},
+            Basic tech support is {rates[0].amount} {rates[0].unit}. IT work is {rates[1].amount} {rates[1].unit}.
+            Both rates are flat. Website development is a fixed quote, not an hourly rate. A drive within {drive.withinMiles} miles of downtown Long Beach is ${drive.withinDollars},
             then ${drive.perMileDollars} a mile. Miles are driving distance, not a straight line. You
             will see the number before any work begins.{' '}
             <Link href="/pricing">See the general rates.</Link>
