@@ -18,6 +18,9 @@ runtime. Deploys on Vercel from `main`; live at https://www.alamitostechnology.c
 - Two people run the practice. Public pages say "the two of us" and do not
   use either name. Do not add names, a title, or a bio, and do not write the
   practice as one person.
-- Commit as `loganipad <49549873+loganipad@users.noreply.github.com>` (set in
-  this repo's git config). Vercel blocks other author emails.
+- Commit as the GitHub user who is pushing. Do not change git user.name or
+  user.email to someone else. The commit email must already be on that
+  person's GitHub account, or Vercel cannot tell who authored it. The
+  repository is public, so either collaborator can deploy. Do not rewrite
+  the author to loganipad.
 - Verify by `npm run build` and checking out/*.html. No test suite.

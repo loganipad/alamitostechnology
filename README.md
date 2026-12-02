@@ -25,9 +25,10 @@ Requires Node 20 or newer.
    and the parking CNAME on `www` first, then add the A and CNAME Vercel asks
    for. Do not touch any MX or TXT records once Google Workspace is set up.
 
-Commits must be authored as `loganipad <49549873+loganipad@users.noreply.github.com>`
-(set in this repo's local git config). Vercel blocks deployments from any
-other author email.
+The repository is public, so either collaborator can deploy. Commit as
+yourself. The email in `git config user.email` has to be an email already
+on your GitHub account, or Vercel cannot match the commit to you and blocks
+the deployment. Do not set the author to the other person's name or email.
 
 ## Where things live
 
