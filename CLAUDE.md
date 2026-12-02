@@ -10,8 +10,8 @@ runtime. Deploys on Vercel from `main`; live at https://www.alamitostechnology.c
   only through `llcActive` in lib/site.js, no used-device buying or trade-in
   offers, no address, no em or en dashes, no client name without permission,
   no tagline).
-- The logo is the palm tree emoji in `components/Mark.jsx` and `public/`.
-  Do not redraw it as an illustration. Colors are palm green and trunk brown:
+- The logo is the drawn palm at `public/palm-logo.png`, shown by
+  `components/Mark.jsx` in the header, hero, and footer. Colors are palm green and trunk brown:
   ink #143528, frond #2e8a4e, link #1b6b3c, trunk #d4924a, paper #f6f3e8.
   Helvetica Neue, wordmark bold
   uppercase letterspaced .2em.
