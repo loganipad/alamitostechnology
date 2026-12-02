@@ -66,7 +66,8 @@ export default function Pricing() {
             <h2>Enter an address. See the drive fee.</h2>
             <p className="lead">
               Type a street and city in {site.area}, or click the map. The number is
-              the driving route from {drive.origin}, not a straight line on the map.
+              the driving route from {drive.origin}, not a straight line on the map. The calculator
+              gives an estimate of the drive fee.
             </p>
           </div>
           <DriveCalculator />
