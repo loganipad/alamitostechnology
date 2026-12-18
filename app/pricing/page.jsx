@@ -7,7 +7,7 @@ export const metadata = {
   alternates: { canonical: '/pricing' },
   title: 'Pricing',
   description:
-    'Basic tech support is $35 an hour. IT work is $65 an hour. Website development is a fixed quote. A drive within 7 miles of downtown Long Beach is $5, then $1 a mile.',
+    'IT work is $65 an hour. Website development is a fixed quote. A drive within 7 miles of downtown Long Beach is $5, then $1 a mile.',
 };
 
 export default function Pricing() {
@@ -16,11 +16,10 @@ export default function Pricing() {
       <section className="page-head">
         <div className="wrap narrow">
           <p className="eyebrow">Pricing</p>
-          <h1>Straightforward hourly rates.</h1>
+          <h1>One straightforward hourly rate.</h1>
           <p className="lead">
-            Basic tech support is {rates[0].amount} {rates[0].unit}. IT work is {rates[1].amount} {rates[1].unit}.
-            Both rates are flat. If a support visit turns into setup work, we stop and tell you the higher rate
-            before continuing. Website development is a fixed quote, not an hourly rate.
+            IT work is {rates[0].amount} {rates[0].unit}. The rate is flat and covers all IT work. Website
+            development is a fixed quote, not an hourly rate.
           </p>
         </div>
       </section>
@@ -90,7 +89,7 @@ export default function Pricing() {
 
       <Cta
         title="Tell us what you need."
-        lead="A sentence or two is enough to say whether it is basic support or a larger job, and what it might cost."
+        lead="A sentence or two is enough to say what is not working, and what it might cost."
       />
     </>
   );
