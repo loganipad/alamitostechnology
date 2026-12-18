@@ -16,9 +16,10 @@ export default function Home() {
             <p className="eyebrow">{site.place}</p>
             <h1>Websites, computers, and Wi-Fi, at your home or office.</h1>
             <p className="lead">
-              {site.base}, the two of us help people at home and small businesses in {site.area} get their
-              websites and technology working and keep them working. We come to you, explain things in plain
-              language, and take care of the details so you can get back to what you were doing.
+              {site.base} we are a boutique consultancy that specializes in helping small businesses and
+              individuals in {site.area} get their websites and technology working and keep them working. We
+              come to you, translate technical jargon into clear, everyday language, and take care of the
+              details so you can get back to what you were doing.
             </p>
             <p className="reassure">
               You do not need to know the technical words. Just tell us what is not working.
@@ -68,7 +69,7 @@ export default function Home() {
           <div className="section-head">
             <p className="eyebrow">What we do</p>
             <h2>Websites, and the technology a home or office runs on.</h2>
-            <p className="lead">Three things we do. Most clients start with one and add the others later.</p>
+            <p className="lead">Four things we do. Most clients start with one and add the others later.</p>
           </div>
           <div className="cards">
             {services.map((s) => (
@@ -178,8 +179,7 @@ export default function Home() {
         <div className="wrap split">
           <div>
             <p className="eyebrow">Common questions</p>
-            <h2>Before you get in touch.</h2>
-            <p className="lead">Short answers to what people ask first.</p>
+            <h2>Frequently Asked Questions (FAQ)</h2>
           </div>
           <div className="faq">
             {faq.map((f) => (
